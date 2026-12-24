@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "generate:site-data": "node scripts/generate-site-data.mjs",
+    "sync:gallery-counts": "node scripts/check-gallery-index.mjs --write-counts",
+    "check:gallery": "node scripts/check-gallery-index.mjs",
     "generate:style-skill": "node scripts/generate-style-skill.mjs",
     "ga4:oauth": "node scripts/google-analytics-oauth.mjs",
     "install:skill": "node scripts/install-style-skill.mjs",

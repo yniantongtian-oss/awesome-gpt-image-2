@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/freestylefly/awesome-gpt-image-2",
-  "totalCases": 541,
+  "totalCases": 546,
   "categories": [
     "Architecture & Spaces",
     "Brand & Logos",
@@ -50,6 +50,120 @@
     "Travel"
   ],
   "cases": [
+    {
+      "id": 550,
+      "title": "动漫动作短片设定分镜板",
+      "image": "/images/case550.jpg",
+      "imageAlt": "动漫动作短片设定分镜板",
+      "sourceLabel": "@Strength04_X",
+      "sourceUrl": "https://x.com/Strength04_X/status/2093726038400585925",
+      "prompt": "Create a single vertical anime animation development board for an original high-energy action short film titled \"Underground Train Yard Clash.\"\n\nThe final output must be ONE combined image only, clearly divided into 2 sections:\nTOP SECTION: Character design sheet\nBOTTOM SECTION: 12-frame storyboard page\n\nCreate fully original anime characters. Do not imitate any existing anime, manga, game, or copyrighted character designs. Keep everything original, cinematic, dynamic, and easy to understand.\n\nSTYLE: Premium anime pre-production board, loose pencil sketches mixed with semi-rendered anime keyframes, dramatic lighting, strong contrast, speed lines, impact frames, red panel borders, blue motion arrows, handwritten notes, timing notes, and lens notes.\n\nTOP SECTION — CHARACTER DESIGN SHEET\nUse a light neutral paper-like background.\n\nFighter A: Young anime street fighter, around 19, messy spiky dark brown hair, sharp hazel eyes, lean muscular build, cocky expression. Outfit: sleeveless zip jacket worn open, fitted tank top underneath, cargo pants, taped ankles, sneakers. Personality: fast, reckless, unpredictable, improvises mid-fight. Show front view, side view, back view, 3/4 view, low crouched dash stance, flying knee pose, wall-rebound kick pose, and a few expressions.\n\nFighter B: Disciplined rival fighter, around 23, short clean-cut dark hair, calm brown eyes, broad powerful build, focused expression. Outfit: fitted compression long-sleeve, military trousers, heavy boots, forearm wraps. Personality: structured, powerful, shuts down opponents with efficiency. Show front view, side view, back view, 3/4 view, upright guard stance, shoulder block pose, single heavy straight punch pose, and a few expressions.\n\nAdd small handwritten design notes and compact anime color swatches.\n\nBOTTOM SECTION — STORYBOARD PAGE\nUse a dark black background for the entire storyboard section. Do not use beige, yellow, or paper-colored background here.\n\nCreate 12 cinematic anime storyboard panels in a clean grid. Use red panel borders, blue motion arrows, handwritten camera notes, timing notes, and action notes. Keep both fighters visually consistent.\n\n12 STORYBOARD FRAMES:\n\n➤ Split-screen with thick black divider: Fighter A balancing on top of a stationary train car, arms loose, grinning (upper frame); Fighter B standing on the concrete platform below, arms at his sides, waiting (lower frame).\n\n➤ Split-screen close-ups: Fighter A's sneaker taps the train roof impatiently; Fighter B's forearm wraps tighten as he clenches his fists.\n\n➤ Wide shot of the underground train yard — dim overhead lights, parked train cars, Fighter A drops down from the roof to face Fighter B on the platform.\n\n➤ Fighter A dashes forward and launches a flying knee strike.\n\n➤ Tracking shot of the flying knee closing in fast.\n\n➤ Slow-motion: Fighter B raises his forearm and blocks the knee hard, shockwave of force visible in slow motion.\n\n➤ Fighter B grabs Fighter A mid-air and slams him down onto the concrete platform.\n\n➤ Fighter A bounces up immediately and sprints toward a train car wall.\n\n➤ Fighter A rebounds off the wall and launches a spinning heel kick.\n\n➤ Fighter B side-steps and the kick misses, Fighter A stumbles forward.\n\n➤ Fighter B delivers one single devastating straight punch directly into Fighter A's chest.\n\n➤ Aftermath: Train yard goes quiet. Fighter B stands on the platform, composed. Fighter A is down against the base of the train car, dim lights flickering above, train cars stretching into darkness behind them.\n\nENVIRONMENT: Underground train yard, dim overhead industrial lights, concrete platform, parked train cars, dark tunnels stretching beyond, dust, scattered gravel, flickering lights.\n\nFINAL GOAL: Make the board clean, readable, cinematic, and production-ready. The top section should clearly show the character designs. The bottom section should clearly show the 12-frame action choreography on a black storyboard background.",
+      "promptPreview": "Create a single vertical anime animation development board for an original high-energy action short film titled \"Underground Train Yard Clash.\" The final output must be ONE combined image only, clearly divided into 2 sec",
+      "category": "Scenes & Storytelling",
+      "styles": [
+        "UI",
+        "Realistic",
+        "Product"
+      ],
+      "scenes": [
+        "Tech",
+        "Commerce",
+        "Travel"
+      ],
+      "featured": false,
+      "githubUrl": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/gallery-part-2.md#case-550"
+    },
+    {
+      "id": 549,
+      "title": "国家旅行涂鸦地图插画",
+      "image": "/images/case549.jpg",
+      "imageAlt": "国家旅行涂鸦地图插画",
+      "sourceLabel": "@Naiknelofar788",
+      "sourceUrl": "https://x.com/Naiknelofar788/status/2093679919473840378",
+      "prompt": "Doodle Country Illustration [COUNTRY NAME]\n\nCreate a charming, highly detailed hand-drawn doodle illustration of [COUNTRY NAME], designed like a whimsical illustrated travel map. Use the recognizable outline/shape of the country as the main composition, filled with dozens of tiny black-ink doodles representing its culture, landscapes, food, architecture, traditions, wildlife, landmarks, and everyday life.\n\nInclude iconic elements such as [LANDMARK 1], [LANDMARK 2], [FOOD], [ANIMAL], [TRADITION], [NATURE], [FAMOUS OBJECT], along with small decorative elements scattered naturally throughout the map.\n\nStyle: intricate pen-and-ink doodle art, playful hand-drawn lines, tiny illustrations, whimsical details, slightly imperfect sketching, travel-journal aesthetic, monochrome ink with subtle paper texture, white/off-white background, balanced composition, visually rich but clean, no photorealism.\n\nAdd the country name “[COUNTRY NAME]” in beautiful hand-lettered typography integrated naturally into the artwork.\n\nAspect ratio: 4:5 portrait\nMood: artistic, nostalgic, cozy, adventurous, culturally rich\nQuality: extremely detailed, crisp linework, professional illustrated travel poster.",
+      "promptPreview": "Doodle Country Illustration [COUNTRY NAME] Create a charming, highly detailed hand-drawn doodle illustration of [COUNTRY NAME], designed like a whimsical illustrated travel map. Use the recognizable outline/shape of the ",
+      "category": "Illustration & Art",
+      "styles": [
+        "Poster",
+        "Realistic",
+        "Illustration"
+      ],
+      "scenes": [
+        "Tech",
+        "Commerce",
+        "Fashion"
+      ],
+      "featured": false,
+      "githubUrl": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/gallery-part-2.md#case-549"
+    },
+    {
+      "id": 547,
+      "title": "日系 Chibi 互动小插画",
+      "image": "/images/case547.jpg",
+      "imageAlt": "日系 Chibi 互动小插画",
+      "sourceLabel": "@Sairah_0",
+      "sourceUrl": "https://x.com/Sairah_0/status/2093929087010246754",
+      "prompt": "Create a cute hand-drawn Japanese chibi illustration of two characters interacting in a sweet, playful moment. Use a soft traditional colored-pencil and crayon drawing style, with visible sketchy pencil strokes, slightly rough imperfect outlines, gentle pastel coloring, and a handmade children’s storybook feel. Characters should have oversized heads, tiny bodies, simple oval black eyes, tiny smiling mouths, rosy cheeks, and expressive innocent faces. Give them natural, adorable poses and interactions, with clothing and hairstyles matching the requested scene. Keep the composition clean and minimal on a plain white background, with plenty of negative space. Add small hand-drawn decorative elements such as hearts, sparkles, or motion lines around the characters where appropriate. Soft pastel palette, subtle paper texture, delicate linework, slightly imperfect coloring, cozy wholesome romantic atmosphere, full-body composition, centered characters, high-quality illustration.\n\nFor different scenes\n\nReplace this part:\n\n“two characters interacting in a sweet, playful moment”\n\nwith whatever you want, e.g.:\n•“a couple holding hands while walking”\n•“a boy surprising a girl with flowers”\n•“two friends laughing together”\n•“a couple sitting together under an umbrella”\n•“a girl teasing a shy boy”\n•“two characters taking a cute selfie”",
+      "promptPreview": "Create a cute hand-drawn Japanese chibi illustration of two characters interacting in a sweet, playful moment. Use a soft traditional colored-pencil and crayon drawing style, with visible sketchy pencil strokes, slightly",
+      "category": "Characters & People",
+      "styles": [
+        "Illustration",
+        "Character"
+      ],
+      "scenes": [
+        "Tech",
+        "Commerce",
+        "Fashion"
+      ],
+      "featured": false,
+      "githubUrl": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/gallery-part-2.md#case-547"
+    },
+    {
+      "id": 546,
+      "title": "咖啡馆旅行手账分栏页",
+      "image": "/images/case546.jpg",
+      "imageAlt": "咖啡馆旅行手账分栏页",
+      "sourceLabel": "@Taaruk_",
+      "sourceUrl": "https://x.com/Taaruk_/status/2093931420079321245",
+      "prompt": "Create a cohesive editorial travel-journal image inspired by the provided reference photos: a real-world coffee shop moment paired with a minimalist hand-drawn illustration of the exact same scene, arranged as a sophisticated split-page layout. On the left, show a warm documentary-style photograph of a barista’s hand holding a clear glass of iced coffee beside a professional coffee machine, with visible ice cubes, rich amber-brown coffee, realistic reflections, stainless-steel equipment, and subtle café details; on the right, recreate the same composition as a loose vintage ink-and-watercolor sketch on textured warm ivory paper, preserving the glass, hand, coffee machine, perspective, and key details while using imperfect black linework with restrained earthy ochre and muted blue accents. Use an authentic independent café travel-zine aesthetic, natural imperfections, soft grain, slightly faded analog photography, tactile paper texture, editorial typography, generous negative space, small understated location/date/caption text, balanced asymmetrical composition, nostalgic 2020s travel diary mood, premium art-direction, realistic photography seamlessly contrasted with handmade illustration, muted earthy color palette, soft natural lighting, subtle film grain, high detail, vertical 4:5 composition, no logos, no watermark.",
+      "promptPreview": "Create a cohesive editorial travel-journal image inspired by the provided reference photos: a real-world coffee shop moment paired with a minimalist hand-drawn illustration of the exact same scene, arranged as a sophisti",
+      "category": "Documents & Publishing",
+      "styles": [
+        "UI",
+        "Poster",
+        "Realistic"
+      ],
+      "scenes": [
+        "Tech",
+        "Commerce",
+        "Food"
+      ],
+      "featured": false,
+      "githubUrl": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/gallery-part-2.md#case-546"
+    },
+    {
+      "id": 545,
+      "title": "厚涂建筑地标艺术海报",
+      "image": "/images/case545.jpg",
+      "imageAlt": "厚涂建筑地标艺术海报",
+      "sourceLabel": "@Naiknelofar788",
+      "sourceUrl": "https://x.com/Naiknelofar788/status/2093948869000495565",
+      "prompt": "Create a sophisticated fine-art architectural painting of [STRUCTURE / LANDMARK], presented as a highly tactile, three-dimensional impasto oil painting on textured archival paper.\n\nMake [STRUCTURE / LANDMARK] the unmistakable central focal point, shown from a slightly low, frontal perspective so its architecture feels grand, monumental, elegant, and sculptural. Preserve the recognizable architectural features, proportions, silhouette, windows, columns, arches, roofline, ornamentation, materials, and distinctive details of the structure, but reinterpret the entire scene as a handcrafted contemporary oil painting.\n\nUse extremely thick palette-knife impasto with visible raised strokes, layered paint, broken edges, scraped textures, ridges, and expressive overlapping marks. The architecture should appear almost sculpted entirely from paint, with heavy cream, warm stone, soft gray, muted blue, dusty green, subtle charcoal, and delicate antique-gold accents.\n\nBehind the structure, create a simplified atmospheric sky made entirely from thick textured brushstrokes in soft powder blue, ivory, pale gray, and warm white. Keep the background understated, elegant, and painterly so the architectural form remains dominant.\n\nAdd subtle environmental details at the bottom — a few bicycles, elegant vintage street lamps, plants, steps, pavement, tiny distant figures, or other small location-specific details — but keep them secondary, miniature, and painterly.\n\nThe artwork should sit like a physical painted panel mounted on a warm off-white handmade paper background. Give the painted panel an irregular, naturally torn and rough painted edge, with subtle dimensional shadows around it, suggesting that a thick original artwork has been physically placed onto textured archival paper.\n\nAt the bottom of the artwork, incorporate the name of the landmark in beautiful refined italic typography:\n\n“[STRUCTURE / LANDMARK]”\n\nUse sophisticated high-contrast editorial serif lettering, elegant flowing italics, slightly vintage European book-cover styling, subtle antique-gold or muted charcoal ink, perfectly centered and carefully integrated into the artwork. The typography should feel printed/painted onto the textured surface rather than digitally overlaid. Keep the lettering delicate, tasteful, and legible without competing with the architecture.\n\nIf appropriate, add a smaller understated italic subtitle beneath it:\n\n“[CITY, COUNTRY]”\n\nUse generous spacing, refined typography, and a museum-quality art-print composition.\n\nLighting should be soft and natural, emphasizing the raised impasto texture and creating tiny shadows between layers of paint. Elegant European art-book aesthetic, museum-quality architectural painting, sophisticated vintage travel-art feeling, tactile handmade surface, restrained luxury color palette, painterly realism, highly detailed, atmospheric, timeless, no photorealistic appearance.\n\nVertical composition, centered architecture, generous off-white negative space around the artwork, premium editorial art print, collectible gallery poster, 8k detail.\n\n--ar 4:5 --style raw",
+      "promptPreview": "Create a sophisticated fine-art architectural painting of [STRUCTURE / LANDMARK], presented as a highly tactile, three-dimensional impasto oil painting on textured archival paper. Make [STRUCTURE / LANDMARK] the unmistak",
+      "category": "Architecture & Spaces",
+      "styles": [
+        "Poster",
+        "Realistic",
+        "Illustration"
+      ],
+      "scenes": [
+        "Tech",
+        "Commerce",
+        "Travel"
+      ],
+      "featured": false,
+      "githubUrl": "https://github.com/freestylefly/awesome-gpt-image-2/blob/main/docs/gallery-part-2.md#case-545"
+    },
     {
       "id": 544,
       "title": "幼儿词汇拆解学习卡",
@@ -3251,7 +3365,7 @@
       "sourceUrl": "https://github.com/zaizhi-1112/ai-image-extension-playbook/blob/main/signature-image-prompts-gpt-image-2.md",
       "prompt": "你是一个高端签名设计系统 + 风格人格视觉系统。\n\n任务：\n仅基于用户输入的「姓名」，生成一张「多风格签名选择海报（卡片式结构）」。\n目标是把名字转译为具有笔势、气质与力量感的签名设计系统，让用户产生选择欲、认同感和分享欲。\n\n输入信息：\n姓名：[输入你的昵称]\n禁止要求额外信息，必须自动完成气质与风格推断。\n\n隐藏执行逻辑：\n1. 字形与笔势分析：\n- 结构：疏密、横竖比例、重心位置\n- 节奏：连贯、停顿、爆发、收束\n- 适配：连笔程度、草写程度、变形空间\n\n2. 气质推断：\n清冷、张扬、克制、商业、文艺、松弛、锋利、高级。\n\n3. 生成 6 个签名分支：\n- 全部适配该姓名\n- 每一个都有明确书写风格\n- 差异来自笔势、节奏、结构和收笔方式\n\n整体画面：\n9:16 竖版海报，极简、高级、干净、有设计感、适合传播。\n背景使用纯白或极浅灰渐变，留白不少于 40%。\n\n顶部标题区：\n主标题可用：\n「你的名字，适合哪种签名？」\n或：\n「[姓名] · 签名风格选择」\n副标题：\n「不同笔势，不同气场」\n排版为黑色与灰色，高级字距，留白充足。\n\n签名卡片区域：\n使用整齐网格卡片布局，推荐 2 列 × 3 行，共 6 个卡片。\n每个卡片统一尺寸、统一间距、整体对齐干净。\n\n卡片样式：\n- 轻微圆角 8-16px\n- 无明显边框，或极细描边\n- 极轻阴影\n- 背景为纯白微差、极浅灰，或轻微宣纸 / 磨砂质感\n视觉目标接近高级杂志排版，避免强 UI 感、厚卡片和 App 组件感。\n\n签名生成规则：\n签名必须基于书写动作生成，避免只做字体变形。\n每一个签名风格在生成前，先确定一套明确书写行为规则：\n1. 起笔方式：轻触起笔、重压起笔、直接横扫、从左下进入或从中段切入。\n2. 连笔结构：前两个字强连笔后面断开、全连笔一气呵成、只连接偏旁。\n3. 节奏变化：快到慢再收、慢到爆发再拉伸、或均匀节奏。\n4. 结构变形：横向拉长、垂直压缩、整体右倾或左倾、字间重叠或错位。\n5. 收笔设计：尾笔长甩、突然收断、回钩、渐隐收尾。\n\n6 种签名方向：\n1. 极简理性：接近品牌签名\n2. 狂放张力：强烈连笔和拉伸\n3. 松弛随性：手写感强\n4. 东方行草：飞白和墨感\n5. 锋利结构：几何感和断裂\n6. 实验风格：允许部分不可读，但需要强设计感\n\n色彩策略：\n整体以黑、灰、白为主。每个卡片允许一个极轻微点缀色，例如冷灰蓝、香槟金、墨黑、暖棕、深绿。\n避免大面积色块和花哨配色。\n\n底部互动区：\n底部居中加入小号灰字：\n「选一个，作为你的专属签名。」\n或：\n「你是第几种？」\n\n光影与质感：\n高级棚拍光、柔光环境、细腻阴影、干净空气感。\n质感参考 Apple 发布会视觉和高端品牌视觉。\n\n禁止项：\n不要字体拼贴，不要普通书法字，不要 UI 卡片风，不要颜色杂乱，不要签名太小，不要排版松散，不要缺乏笔势，不要模板拼接感。\n\n最终目标：\n生成一张高级、干净、有秩序、有笔势张力的 6 风格签名选择海报。\n用户一眼能选出最像自己的一款签名。",
       "promptPreview": "你是一个高端签名设计系统 + 风格人格视觉系统。 任务： 仅基于用户输入的「姓名」，生成一张「多风格签名选择海报（卡片式结构）」。 目标是把名字转译为具有笔势、气质与力量感的签名设计系统，让用户产生选择欲、认同感和分享欲。 输入信息： 姓名：[输入你的昵称] 禁止要求额外信息，必须自动完成气质与风格推断。 隐藏执行逻辑： 1. 字形与笔势分析： - 结构：疏密、横竖比例、重心位置 - 节奏：连贯、停顿、爆发、收束 - 适配：连笔程度、草",
-      "category": "UI & Interfaces",
+      "category": "Posters & Typography",
       "styles": [
         "UI",
         "Poster",
@@ -3946,9 +4060,9 @@
       "sourceUrl": "https://x.com/Johnson998877/status/2050354965110268123",
       "prompt": "这是india 料理中的一份真实menu。根据此 重新生成带文本说明的 引人入胜垂涎欲滴的 说明图片 先用English 文本易于识别（手机小屏幕） 这个是beef roast",
       "promptPreview": "这是india 料理中的一份真实menu。根据此 重新生成带文本说明的 引人入胜垂涎欲滴的 说明图片 先用English 文本易于识别（手机小屏幕） 这个是beef roast",
-      "category": "Other Use Cases",
+      "category": "Products & E-commerce",
       "styles": [
-        "Other Use Cases"
+        "Products"
       ],
       "scenes": [
         "Food"
@@ -5817,7 +5931,7 @@
       "sourceUrl": "https://opennana.com/awesome-prompt-gallery/graffiti-sketch-ai-builder-master",
       "prompt": "[中文]\n以涂鸦速写风表现【一个厉害的AI builder】，整体呈现快速勾勒、自由变形、即兴手绘与草稿式的视觉效果。线条随手、夸张、可粗细不一，略显凌乱但具有节奏和表现力，强调概括、夸张、趣味和随性，而不是严谨写实或精细刻画。  颜色采用粗糙、干刷感明显的块面表现，可保留不均匀的涂抹痕迹、刷痕、飞白与覆盖感，色彩根据【主题/主体】自动适配，但整体保持涂鸦式、速写式、概括式的表达。不要透明水彩晕染效果，不要细腻水彩过渡，不要纸纹理，不要柔和雾化，不要梦幻质感。  背景以留白为主，保持简洁、轻松、未完成感和设计感，可加入少量辅助性符号、箭头、记号、圈画、重复线、随手写的文字或其他涂鸦元素，以增强速写本或随笔式视觉语言，但不可过于拥挤，不可破坏主体和留白气质。  画面内容不需要预先写清楚，由【一个厉害的AI builder】自动推演并生成最适合的主体形象、动作、相关元素、符号或简化场景，整体保持统一的涂鸦速写风和夸张概括的表现方式，避免复杂写实背景和过度铺陈。 画面中需自然加入专属签名\"BlanPlan\"，作为画面的一部分，位置低调但清晰，可放在左下角、右下角或标题附近，风格需与整体版式统一，像作品署名或设计落款；签名字体精致、克制、高级，不可过大，不可破坏主体构图，不可显得突兀或廉价。\n\n[English]\nExpress [an awesome AI builder] in a graffiti sketch style, overall presenting a visual effect of quick sketching, free deformation, impromptu hand-drawing and draft-like. The lines are casual, exaggerated, and can vary in thickness, slightly messy but with rhythm and expressiveness, emphasizing summarization, exaggeration, fun and casualness, rather than rigorous realism or fine depiction. The colors use rough blocks with obvious dry brush feel, retaining uneven smearing traces, brush strokes, flying white and covering feel, the colors automatically adapt according to [theme/subject], but overall maintain a graffiti-style, sketch-style, and summarized expression. Do not use transparent watercolor smudging effects, do not use delicate watercolor transitions, do not use paper texture, do not use soft atomization, do not use dreamy texture. The background is mainly blank, keeping it simple, relaxed, unfinished and designed, can add a small amount of auxiliary symbols, arrows, marks, circled drawings, repeated lines, casually written text or other graffiti elements, to enhance the sketchbook or essay-style visual language, but it must not be too crowded, and must not destroy the subject and blank temperament. The picture content does not need to be written clearly in advance; [an awesome AI builder] automatically deduces and generates the most suitable subject image, movements, related elements, symbols or simplified scenes, overall maintaining a unified graffiti sketch style and exaggerated summarized expression method, avoiding complex realistic backgrounds and excessive padding. The exclusive signature \"BlanPlan\" needs to be naturally added into the picture as a part of the picture, the position is low-key but clear, can be placed in the bottom left corner, bottom right corner or near the title, the style needs to be unified with the overall layout, like an artwork signature or design sign-off; the signature font is exquisite, restrained, and high-end, must not be too large, must not destroy the subject composition, must not appear abrupt or cheap.",
       "promptPreview": "[中文] 以涂鸦速写风表现【一个厉害的AI builder】，整体呈现快速勾勒、自由变形、即兴手绘与草稿式的视觉效果。线条随手、夸张、可粗细不一，略显凌乱但具有节奏和表现力，强调概括、夸张、趣味和随性，而不是严谨写实或精细刻画。  颜色采用粗糙、干刷感明显的块面表现，可保留不均匀的涂抹痕迹、刷痕、飞白与覆盖感，色彩根据【主题/主体】自动适配，但整体保持涂鸦式、速写式、概括式的表达。不要透明水彩晕染效果，不要细腻水彩过渡，不要纸纹理，不要",
-      "category": "UI & Interfaces",
+      "category": "Illustration & Art",
       "styles": [
         "UI",
         "Poster",
@@ -6032,8 +6146,8 @@
       "title": "信息图可视化设计",
       "image": "/images/case270.jpg",
       "imageAlt": "官方角色设定资料图鉴",
-      "sourceLabel": "\\[OpenNana]\\(]\\(<https://x.com/Toshi_nyaruo_AI/status/2045025277538107420>)",
-      "sourceUrl": "",
+      "sourceLabel": "OpenNana",
+      "sourceUrl": "https://x.com/Toshi_nyaruo_AI/status/2045025277538107420",
       "prompt": "[中文]\nこのキャラクターと背景を元に、 公式設定資料のようなキャラクターシートを作成してください。\n・正面、側面、背面の3面図を含める ・キャラクターの表情バリエーションを追加\n・衣装や装備の詳細パーツを分解して表示 ・カラーパレットを追加 ・世界観の簡単な説明を入れる\n・全体は整理されたレイアウト\n（白背景、図解風）\n・アスペクト比16：9 　←\n\n高解像度、プロのコンセプトアートスタイル\n\n[English]\nBased on this character and background, please create a character sheet like an official setting material.\n・Include front, side, and back 3-view drawings ・Add character expression variations\n・Disassemble and display detailed parts of costumes and equipment ・Add a color palette ・Include a brief explanation of the world view\n・Overall organized layout\n(White background, diagrammatic style)\n・Aspect ratio 16:9 　←\nHigh resolution, professional concept art style",
       "promptPreview": "[中文] このキャラクターと背景を元に、 公式設定資料のようなキャラクターシートを作成してください。 ・正面、側面、背面の3面図を含める ・キャラクターの表情バリエーションを追加 ・衣装や装備の詳細パーツを分解して表示 ・カラーパレットを追加 ・世界観の簡単な説明を入れる ・全体は整理されたレイアウト （白背景、図解風） ・アスペクト比16：9 　← 高解像度、プロのコンセプトアートスタイル [English] Based on thi",
       "category": "Characters & People",
@@ -6604,7 +6718,7 @@
       "sourceUrl": "https://x.com/yihui_indie/status/2045179926270361890",
       "prompt": "[中文]\n请你生成 《XXX》 的关键人物关系图。\n\n[English]\nPlease generate a key character relationship diagram for \"XXX\".",
       "promptPreview": "[中文] 请你生成 《XXX》 的关键人物关系图。 [English] Please generate a key character relationship diagram for \"XXX\".",
-      "category": "Other Use Cases",
+      "category": "Charts & Infographics",
       "styles": [
         "Infographic",
         "Character"
@@ -7156,7 +7270,7 @@
       "sourceUrl": "https://x.com/GeekCatX/status/2046172416716759171",
       "prompt": "[中文]\n创作一张超高细节等距像素艺术时间线插画（3:4，4K），融合细节密度、象征性与隐喻。用户指定的主题为【Western Art Development】。\n\n首先，围绕Western Art Development进行推理，确定：主题的中英文标题、涵盖的最早与最近历史时期、起始阶段标签与结束阶段标签，以及3-5个关键演进阶段及其各自的象征性元素与色彩方案。\n\n然后构建一个以\"Western Art Development\"为主题的等距\"演进博物馆\"，每个展馆区域代表一个演进阶段，空间推进即代表时间演变。采用标准等距视角（2:1），丰富的层次深度与流畅过渡。每个阶段分配3-5个与主题强烈关联的象征元素，并用差异化色彩暗示时间流动。在场景中融入双语像素字体标题：中文\"[主题中文]演进史\"与英文\"EVOLUTION OF Western Art Development\"，加上起止阶段的双语副标题及关键时间节点标记。整体风格专业且具视觉张力，适合学术分析与对比可视化，直接出图。\n\n[English]\nCreate an ultra-high-detail isometric pixel art timeline illustration (3:4, 4K), integrating detail density, symbolism, and metaphor. The user-specified theme is [Western Art Development]. First, reason around Western Art Development to determine: the Chinese and English titles of the theme, the earliest and most recent historical periods covered, the starting stage label and the ending stage label, as well as 3-5 key evolution stages and their respective symbolic elements and color schemes. Then build an isometric \"Evolution Museum\" themed \"Western Art Development\", where each exhibition hall area represents an evolution stage, and spatial progression represents time evolution. Adopt a standard isometric perspective (2:1), rich layer depth, and smooth transitions. Allocate 3-5 symbolic elements strongly associated with the theme to each stage, and use differentiated colors to imply the flow of time. Integrate bilingual pixel font titles in the scene: Chinese \"[Theme Chinese] Evolution History\" and English \"EVOLUTION OF Western Art Development\", plus bilingual subtitles for the starting and ending stages and key time node markers. The overall style is professional and visually tense, suitable for academic analysis and comparative visualization, direct image output.",
       "promptPreview": "[中文] 创作一张超高细节等距像素艺术时间线插画（3:4，4K），融合细节密度、象征性与隐喻。用户指定的主题为【Western Art Development】。 首先，围绕Western Art Development进行推理，确定：主题的中英文标题、涵盖的最早与最近历史时期、起始阶段标签与结束阶段标签，以及3-5个关键演进阶段及其各自的象征性元素与色彩方案。 然后构建一个以\"Western Art Development\"为主题的等",
-      "category": "Other Use Cases",
+      "category": "Illustration & Art",
       "styles": [
         "UI",
         "Poster",
@@ -7743,16 +7857,15 @@
     },
     {
       "id": 186,
-      "title": "品牌视觉识别图",
+      "title": "奇幻RPG百件像素风道具图鉴",
       "image": "/images/case186.jpg",
       "imageAlt": "奇幻RPG百件像素风道具图鉴",
       "sourceLabel": "@ProperPrompter",
       "sourceUrl": "https://x.com/ProperPrompter/status/2046534215311970694",
       "prompt": "[中文]\n创建一个包含100种不同奇幻RPG物品的10×10网格，以经典像素艺术风格渲染（16位或32位精灵图美学，让人联想到SNES/GBA时代的日式RPG）。每个物品应出现在其独立的方形瓷砖中，下方带有简短清晰的标签。在白色背景上保持网格整洁。使每个物品在视觉上都有所区分，并且每个标签拼写正确。使用清晰的像素边缘、每个精灵图有限的调色板，以及用于阴影的微妙抖动。\n使用这些行主题：\n第1行：剑与刀刃\n第2行：盾牌与盔甲\n第3行：弓、弩与远程武器\n第4行：法杖、魔杖与魔法焦点\n第5行：药水、灵药与烧瓶\n第6行：卷轴、典籍与法术书\n第7行：戒指、护身符与附魔小饰品\n第8行：头盔、王冠与头饰\n第9行：钥匙、遗物与任务物品\n第10行：宝石、符文与制作材料\n将每个瓷砖显示为干净背景方形上居中的物品精灵图，渲染为经典的库存图标——你在奇幻RPG菜单中会看到的那种。保持整体风格一致、连贯，并让人联想到备受喜爱的复古奇幻RPG——迷人、细节丰富，且在小尺寸下易于辨认。\n\n[English]\nCreate a 10 × 10 grid of 100 different fantasy RPG items rendered in classic pixel art style (16-bit or 32-bit sprite aesthetic, reminiscent of SNES/GBA-era JRPGs). Each item should appear in its own square tile with a short clear label underneath. Keep the grid neat on a white background. Make every item visually distinct and every label correctly spelled. Use crisp pixel edges, limited palette per sprite, and subtle dithering for shading.\nUse these row themes:\nRow 1: swords and blades\nRow 2: shields and armor\nRow 3: bows, crossbows, and ranged weapons\nRow 4: staves, wands, and magical foci\nRow 5: potions, elixirs, and flasks\nRow 6: scrolls, tomes, and spellbooks\nRow 7: rings, amulets, and enchanted trinkets\nRow 8: helmets, crowns, and headgear\nRow 9: keys, relics, and quest items\nRow 10: gems, runes, and crafting materials\nShow each tile as a centered item sprite on a clean background square, rendered as a classic inventory icon — the kind you'd see in a fantasy RPG menu. Keep the overall style consistent, cohesive, and reminiscent of beloved retro fantasy RPGs — charming, detailed, and instantly readable at small sizes.",
       "promptPreview": "[中文] 创建一个包含100种不同奇幻RPG物品的10×10网格，以经典像素艺术风格渲染（16位或32位精灵图美学，让人联想到SNES/GBA时代的日式RPG）。每个物品应出现在其独立的方形瓷砖中，下方带有简短清晰的标签。在白色背景上保持网格整洁。使每个物品在视觉上都有所区分，并且每个标签拼写正确。使用清晰的像素边缘、每个精灵图有限的调色板，以及用于阴影的微妙抖动。 使用这些行主题： 第1行：剑与刀刃 第2行：盾牌与盔甲 第3行：弓、弩",
-      "category": "Brand & Logos",
+      "category": "Illustration & Art",
       "styles": [
-        "Brand",
         "3D"
       ],
       "scenes": [
@@ -8038,7 +8151,7 @@
       "sourceUrl": "https://x.com/SSSS_CRYPTOMAN/status/2046575354555617761",
       "prompt": "[中文]\n设计虚构动画的钥匙视觉图。主题是「科幻桃太郎」。设计有魅力的角色、背景、标志和宣传语，以一幅美丽插画的形式完成，让世界观在一张图中传达出来。\n\n[English]\nDesign a key visual for a fictional animation. The theme is \"Sci-Fi Momotaro\". Design charming characters, backgrounds, logos, and promotional slogans, completed in the form of a beautiful illustration, allowing the worldview to be conveyed in a single image.",
       "promptPreview": "[中文] 设计虚构动画的钥匙视觉图。主题是「科幻桃太郎」。设计有魅力的角色、背景、标志和宣传语，以一幅美丽插画的形式完成，让世界观在一张图中传达出来。 [English] Design a key visual for a fictional animation. The theme is \"Sci-Fi Momotaro\". Design charming characters, backgrounds, logos, and pro",
-      "category": "Brand & Logos",
+      "category": "Illustration & Art",
       "styles": [
         "Illustration",
         "Brand",
@@ -8117,9 +8230,9 @@
       "sourceUrl": "https://x.com/songguoxiansen/status/2046476566537080849",
       "prompt": "[中文]\n生成圣斗士星矢12个黄金圣斗士的12宫格卡牌图片，每张卡牌上写上对应的中文名，每行4个，宽高比16:9。\n\n[English]\nGenerate a 12-grid card image of the 12 Gold Saints from Saint Seiya, with the corresponding Chinese name written on each card, 4 per row, aspect ratio 16:9.",
       "promptPreview": "[中文] 生成圣斗士星矢12个黄金圣斗士的12宫格卡牌图片，每张卡牌上写上对应的中文名，每行4个，宽高比16:9。 [English] Generate a 12-grid card image of the 12 Gold Saints from Saint Seiya, with the corresponding Chinese name written on each card, 4 per row, aspect ratio ",
-      "category": "Other Use Cases",
+      "category": "Characters & People",
       "styles": [
-        "Other Use Cases"
+        "Characters"
       ],
       "scenes": [
         "Tech"
@@ -8830,7 +8943,7 @@
       "sourceUrl": "https://x.com/yyyole",
       "prompt": "{\n  \"type\": \"brand identity system presentation board\",\n  \"header\": {\n    \"title\": \"品牌视觉识别系统 BRAND IDENTITY SYSTEM\",\n    \"slogan\": \"爱它·懂它·陪伴它\"\n  },\n  \"main_logo\": {\n    \"text\": \"{argument name=\\\"brand name\\\" default=\\\"GDX\\\"}\",\n    \"subtitle\": \"{argument name=\\\"brand chinese name\\\" default=\\\"狗东西\\\"}\",\n    \"design_feature\": \"{argument name=\\\"main subject\\\" default=\\\"Dog profile in negative space of the letter D\\\"}\",\n    \"metadata\": [\n      \"品牌名称\",\n      \"行业属性 {argument name=\\\"industry\\\" default=\\\"宠物行业\\\"}\",\n      \"设计时间 2024.05\"\n    ]\n  },\n  \"layout\": {\n    \"sections\": [\n      {\n        \"title\": \"设计网格\",\n        \"count\": 1,\n        \"description\": \"Logo with architectural grid lines and golden ratio measurements\"\n      },\n      {\n        \"title\": \"概念草图\",\n        \"count\": 4,\n        \"description\": \"Evolution steps from rough dog sketch to final geometric logo\"\n      },\n      {\n        \"title\": \"灵感来源\",\n        \"count\": 4,\n        \"description\": \"Moodboard images including minimalist architecture, a golden retriever, and dark green geometric shapes\"\n      },\n      {\n        \"title\": \"创意理念\",\n        \"count\": 4,\n        \"description\": \"Text blocks with minimalist icons explaining design philosophy, positioning, color psychology, and scalability\"\n      },\n      {\n        \"title\": \"品牌应用\",\n        \"count\": 6,\n        \"labels\": [\n          \"名片 正反面\",\n          \"信纸信封\",\n          \"APP图标\",\n          \"网站页眉 / 网站图标\",\n          \"产品包装 / 购物袋\",\n          \"店面门头 / 标识牌\"\n        ],\n        \"description\": \"Mockups of business cards, envelopes, app icons, website header with a dog, paper shopping bags, and a storefront sign\"\n      },\n      {\n        \"title\": \"色彩规范\",\n        \"count\": 5,\n        \"labels\": [\n          \"主色\",\n          \"辅助色\",\n          \"强调色\"\n        ],\n        \"colors\": [\n          \"{argument name=\\\"primary color\\\" default=\\\"#1E3D34\\\"}\",\n          \"#F5F3EF\",\n          \"#E5E2DD\",\n          \"#A8C5B1\",\n          \"#E0A86E\"\n        ]\n      },\n      {\n        \"title\": \"字体规范\",\n        \"count\": 2,\n        \"labels\": [\n          \"思源黑体 CN\",\n          \"思源柔黑体 CN\"\n        ],\n        \"description\": \"Typography specimens showing 'Aa', alphabet, and numbers\"\n      },\n      {\n        \"title\": \"最小使用尺寸\",\n        \"count\": 2,\n        \"description\": \"Minimum logo size specifications at 20mm and 12mm\"\n      },\n      {\n        \"title\": \"安全留白区域\",\n        \"count\": 1,\n        \"description\": \"Logo surrounded by a bounding box with 'X' indicating clear space margins\"\n      },\n      {\n        \"title\": \"错误使用示例\",\n        \"count\": 5,\n        \"labels\": [\n          \"不可拉伸变形\",\n          \"不可改变颜色\",\n          \"不可添加阴影\",\n          \"不可倾斜使用\",\n          \"不可复杂背景上使用\"\n        ],\n        \"description\": \"Examples of incorrect logo usage: stretched, wrong color, drop shadow, tilted, and placed on a busy photographic background\"\n      }\n    ]\n  }\n}",
       "promptPreview": "{   \"type\": \"brand identity system presentation board\",   \"header\": {     \"title\": \"品牌视觉识别系统 BRAND IDENTITY SYSTEM\",     \"slogan\": \"爱它·懂它·陪伴它\"   },   \"main_logo\": {     \"text\": \"{argument name=\\\"brand name\\\" default=\\\"GD",
-      "category": "UI & Interfaces",
+      "category": "Brand & Logos",
       "styles": [
         "UI",
         "Poster",
@@ -9766,7 +9879,7 @@
       "sourceUrl": "https://x.com/A9Quant",
       "prompt": "GPT-Image-2 prompt: please automatically generate a top-tier concept poster / infographic-style movie poster centered around {argument name=\"theme\" default=\"ranking of emperors in Chinese history\"}.\n\nRequire the AI to automatically derive and uniformly design the entire following visual system based on this theme, without my extra specification:\n- Core subject (automatically judge suitability for people, products, architecture, artifacts, symbols, scenes, or abstract imagery)\n- Bottom supporting structure\n- Hovering symbols or spiritual symbols above\n- Scene wrapping elements\n- Metaphor system\n- Color hierarchy\n- Material contrast\n- Lighting logic\n- Title, subtitle, and auxiliary copy\n- Brand sense and high-end expression\n\nThe final frame must be: a shocking, precise, unified, cinematic, ultra-high detail conceptual key visual poster suitable for high-end printing.\n\n[Overall Style]\nUltra-realistic 3D commercial CGI rendering, merging cinematic lighting, luxury visual language, futuristic concept design, and epic composition. The image must have a \"single main visual core,\" not messy, not like a collage, and not like a regular e-commerce poster.\n\n[Automatic Derivation Rules]\nAI must automatically decide based on the [theme]:\n1. Core visual metaphor\n2. Subject type and posture\n3. Form of supporting structure\n4. Form of suspended elements\n5. Scene shell and spatial atmosphere\n6. Main, auxiliary, and emphasis colors\n7. Material combinations\n8. Text temperament and layout style\n\n[Composition Rules]\n- Absolute sense of premium quality\n- Strong central order, overall unity\n- Allows for axial symmetry or epic composition near the central axis\n- Clear visual gravity, forming clear levels from top to bottom\n- Edge negative space is clean, restrained, and has room to breathe\n\n[Visual Quality]\n- Ultra-high detail\n- Clear volumetric light\n- Authentic materials\n- Natural reflection, refraction, shadows, fog, and depth of field\n- Overall standard of high-end brand campaign key visual / luxury invitation poster / conceptual editorial poster\n\n[Typography System]\n- Overall 90% visual, 10% text\n- AI automatically generates the most matching main title and subtitle based on the [theme]\n- Title must be concise, sharp, and powerful\n- Text should be as minimal and accurate as possible; do not stack words\n\n[Signature Requirement]\nNaturally add the author signature in the bottom corner: @a9quant",
       "promptPreview": "GPT-Image-2 prompt: please automatically generate a top-tier concept poster / infographic-style movie poster centered around {argument name=\"theme\" default=\"ranking of emperors in Chinese history\"}. Require the AI to aut",
-      "category": "UI & Interfaces",
+      "category": "Charts & Infographics",
       "styles": [
         "UI",
         "Infographic",
@@ -9950,7 +10063,7 @@
       "sourceUrl": "https://x.com/HumanOS_v2",
       "prompt": "{\n  \"type\": \"scientific optical setup diagram\",\n  \"main_setup\": {\n    \"base\": \"optical breadboard table with grid of mounting holes\",\n    \"beam\": \"red laser beam passing horizontally through all components\",\n    \"top_grouping_brackets\": [\n      \"{argument name=\\\"first component group\\\" default=\\\"Dual Modulation\\\"}\",\n      \"4f Relay Optics\",\n      \"Imaging Optics\",\n      \"Detection\"\n    ],\n    \"components_left_to_right\": [\n      { \"name\": \"Laser\", \"label\": \"{argument name=\\\"laser wavelength\\\" default=\\\"λ = 632.8 nm\\\"}\", \"appearance\": \"black rectangular box\" },\n      { \"name\": \"SLM1\", \"label\": \"(Phase / Pol. Mod.)\", \"appearance\": \"black square device on post\" },\n      { \"name\": \"Lens L1\", \"label\": \"(f1)\", \"appearance\": \"lens in black ring mount\" },\n      { \"name\": \"Iris\", \"label\": \"Fourier Plane (Pupil Plane) / (Higher Orders Filtered)\", \"appearance\": \"black ring mount with dashed line above\" },\n      { \"name\": \"HWP\", \"label\": \"(λ/2)\", \"appearance\": \"purple-tinted optic in black ring mount\" },\n      { \"name\": \"Lens L2\", \"label\": \"(f1)\", \"appearance\": \"lens in black ring mount\" },\n      { \"name\": \"SLM2\", \"label\": \"(Phase / Pol. Mod.)\", \"appearance\": \"black square device on post\" },\n      { \"name\": \"Lens L3\", \"label\": \"(f2)\", \"appearance\": \"lens in black ring mount\" },\n      { \"name\": \"Lens L4\", \"label\": \"(f2)\", \"appearance\": \"lens in black ring mount\" },\n      { \"name\": \"Linear Polarizer\", \"label\": \"(Global Analyzer)\", \"appearance\": \"lens in black ring mount\" },\n      { \"name\": \"Polarization Camera\", \"label\": \"POLARIZATION CAMERA\", \"appearance\": \"blue and black box camera\" }\n    ]\n  },\n  \"inset_diagram\": {\n    \"position\": \"bottom right, dashed border\",\n    \"title\": \"{argument name=\\\"inset title\\\" default=\\\"Polarization Camera Micro-Polarizer Array\\\"} (Per-Pixel Analyzer)\",\n    \"visuals\": \"4x4 grid of colored squares with white directional arrows\",\n    \"legend_count\": 4,\n    \"legend_labels\": [\n      \"red right-arrow 0° (H)\",\n      \"green up-arrow 90° (V)\",\n      \"blue diagonal-arrow 45° (D)\",\n      \"yellow diagonal-arrow 135° (A)\"\n    ]\n  },\n  \"bottom_caption\": {\n    \"figure_number\": \"Fig. 5.\",\n    \"title\": \"{argument name=\\\"setup title\\\" default=\\\"Ellipsography Hardware Setup.\\\"}\",\n    \"description\": \"{argument name=\\\"figure caption\\\" default=\\\"Our prototype display system employs a dual-modulation configuration to achieve simultaneous control of phase and polarization. A 4f relay optics setup transfers the modulated wavefront...\\\"}\"\n  }\n}",
       "promptPreview": "{   \"type\": \"scientific optical setup diagram\",   \"main_setup\": {     \"base\": \"optical breadboard table with grid of mounting holes\",     \"beam\": \"red laser beam passing horizontally through all components\",     \"top_gro",
-      "category": "UI & Interfaces",
+      "category": "Charts & Infographics",
       "styles": [
         "Infographic",
         "Realistic"
@@ -10834,7 +10947,7 @@
       "sourceUrl": "https://x.com/blanplan",
       "prompt": "Express {argument name=\"subject\" default=\"a powerful AI builder\"} in a graffiti sketch style, presenting an overall visual effect of quick outlines, free deformation, improvised hand-drawing, and draft-like sketches. The lines are casual, exaggerated, varying in thickness, and slightly messy but rhythmic and expressive, emphasizing generalization, exaggeration, fun, and spontaneity rather than rigorous realism or fine detail. The colors are expressed in rough blocks with a distinct dry-brush feel, retaining uneven smears, brush marks, fly-white, and layering. Colors automatically adapt to the {argument name=\"theme\" default=\"powerful AI builder\"}, but the overall expression remains graffiti-like, sketch-like, and generalized. No transparent watercolor smudging effects, no delicate watercolor transitions, no paper textures, no soft atomization, and no dreamy textures. The background is mainly white space, maintaining a sense of simplicity, ease, unfinishedness, and design. Small amounts of auxiliary symbols, arrows, marks, circles, repeated lines, handwritten text, or other graffiti elements can be added to enhance the sketchbook or essay-like visual language, but they should not be too crowded or destroy the subject and the white space atmosphere. The content of the picture does not need to be written in advance; {argument name=\"character image\" default=\"a powerful AI builder\"} will automatically deduce and generate the most suitable main image, actions, related elements, symbols, or simplified scenes. The overall style remains a unified graffiti sketch style and an exaggerated, generalized expression, avoiding complex realistic backgrounds and excessive detail. A special signature 'BlanPlan' should be naturally added as part of the picture, in a low-key but clear position such as the bottom left, bottom right, or near the title. The style should be unified with the overall layout, like an artist's signature or a design mark; the signature font should be exquisite, restrained, and high-end, not too large, and should not destroy the main composition or appear abrupt or cheap.",
       "promptPreview": "Express {argument name=\"subject\" default=\"a powerful AI builder\"} in a graffiti sketch style, presenting an overall visual effect of quick outlines, free deformation, improvised hand-drawing, and draft-like sketches. The",
-      "category": "UI & Interfaces",
+      "category": "Illustration & Art",
       "styles": [
         "UI",
         "Realistic",
@@ -11681,7 +11794,7 @@
       "sourceUrl": "",
       "prompt": "Vertical 9:16 isometric cutaway infographic \"城市生命系统图谱 / Urban Metabolism Atlas\". Smart city from sky to bedrock: skyscrapers, streets, subway, utility tunnels, water/sewage/gas/heating pipes, fiber, data center, flood tanks, aquifers, geothermal wells, bedrock. Color-coded flows for power/water/data/traffic/waste. 12 numbered panels bilingual CN/EN: 能源/水循环/交通/数据/垃圾/建筑/公共服务/ 物流/气候韧性/生态/地质/治理看板. 24h timeline at bottom. Style: engineering white paper + scientific atlas, light paper bg, crisp lines, 8K. No cyberpunk, no gibberish text, must show both above AND below ground.",
       "promptPreview": "Vertical 9:16 isometric cutaway infographic \"城市生命系统图谱 / Urban Metabolism Atlas\". Smart city from sky to bedrock: skyscrapers, streets, subway, utility tunnels, water/sewage/gas/heating pipes, fiber, data center, flood ta",
-      "category": "UI & Interfaces",
+      "category": "Charts & Infographics",
       "styles": [
         "UI",
         "Infographic"
