@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/github/stars/freestylefly/awesome-gpt-image-2?style=flat-square&color=rgb(25%2C%20121%2C%20255)" alt="Stars"></a>
   <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/github/forks/freestylefly/awesome-gpt-image-2?style=flat-square&color=green" alt="Forks"></a>
-  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/badge/Cases-544-blueviolet?style=flat-square" alt="Cases"></a>
+  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/badge/Cases-546-blueviolet?style=flat-square" alt="Cases"></a>
   <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/badge/100%25-Original_AI_Rewritten-green?style=flat-square" alt="Original"></a>
   <a href="https://github.com/sponsors/freestylefly"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ff69b4?style=flat-square" alt="Sponsor"></a>
 </p>
@@ -63,9 +63,13 @@ Follow the WeChat official account **苍何** or scan the QR code below to recei
 | Sponsor | Description |
 | ------- | ----------- |
 | <a href="https://apimart.ai/register?aff=oQgzUQ"><img src="data/images/sponsors/apimart.jpg" alt="APIMart" width="240"></a> | Thanks to APIMart for sponsoring this project! APIMart is a low-cost API platform for AI image & video generation — GPT-Image-2 from `$0.006/image`, 160+ images per dollar. One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts, switch models without changing code. Pay-as-you-go with no monthly fee — [sign up here](https://apimart.ai/register?aff=oQgzUQ) to get started. |
-| <a href="https://www.hiapi.ai/zh/register?aff=DzuH"><img src="data/images/sponsors/hiapi.jpg" alt="hiapi" width="240"></a> | Thanks to hiapi for sponsoring this project! hiapi is an AI image & video generation API platform — GPT-Image-2 (text-to-image, image edit, 1K–4K) alongside video models like Seedance, Kling and Wan, all through one unified async API: submit a task, get a `task_id`, fetch results by polling or callback, batch without timeouts, switch models without code changes. Every result is stored on hiapi's own CDN with **persistent storage**, so your image/video URLs stay available long-term and can be fetched anytime — no rushing to download and back them up yourself. Native Remote MCP and Agent Skills plug straight into Claude Code & Cursor. Chinese UI & docs, WeChat Pay, pay-as-you-go with no monthly fee — new users get $1 free credit (~50 images). [Sign up here](https://www.hiapi.ai/en/register?aff=DzuH&utm_source=github&utm_medium=sponsor&utm_campaign=awesome-gpt-image-2). |
+| <a href="https://www.dreamto.ai/?utm_source=awesome-gpt-image-2"><img src="data/images/sponsors/dreamto.jpg" alt="DreamTo" width="240"></a> | Thanks to **[DreamTo](https://www.dreamto.ai/?utm_source=awesome-gpt-image-2)** for sponsoring this project! DreamTo aims to be **the most cost-effective AI API platform**, offering Day 0 access to the latest and most popular AI models worldwide, with savings of up to **90% off official pricing**.<br>🔥 **GPT Image from just $0.004/image — generate 250 images for $1!** Nano Banana models start at $0.01/image, with deep discounts on leading video models including Kling, Seedance, Wan, and MAGI.<br>🎁 **Sign up to get 10 free Nano Banana images, 2 free MiniMax H3 videos, and unlimited free access to MiniMax H3 Image!**<br>👉 **[Sign up for DreamTo and claim your free credits →](https://www.dreamto.ai/?utm_source=awesome-gpt-image-2)** |
+| <a href="https://apixo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=awesome_gpt_image&utm_content=brand_mention" target="_blank" rel="noopener noreferrer"><img src="data/images/sponsors/apixo-ai-stacked-on-black.png" width="90" alt="APIXO AI: All-in-One AI Video Maker & Multimodal Creation Platform"></a> | **[APIXO AI](https://apixo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=awesome_gpt_image&utm_content=brand_mention): All-in-One AI Video Maker & Multimodal Creation Platform**<br><br>Generate 4K cinematic visuals easily on the web, or scale via robust enterprise APIs.<br>🔥 **[Seedream 5.5](https://apixo.ai/models/seedream-5-5?utm_source=github&utm_medium=sponsorship&utm_campaign=awesome_gpt_image&utm_content=seedream_5_5) Text-to-Image API: 30% OFF official rate, from $0.014/image!**<br>Integrated with Seedance 2.5 video generation.<br>👉 **[Explore APIXO Black Friday Deals & Free Credits →](https://apixo.ai/deals/black-friday?utm_source=github&utm_medium=sponsorship&utm_campaign=awesome_gpt_image&utm_content=black_friday)** |
+| <a href="https://www.hiapi.ai/en/register?aff=DzuH&utm_source=github&utm_medium=sponsor&utm_campaign=awesome-gpt-image-2"><img src="data/images/sponsors/hiapi.jpg" alt="hiapi" width="240"></a> | Thanks to HiAPI for sponsoring this project! HiAPI brings GPT Image 2.5 Flare and Sunburst alongside other image, video, and audio models into one API platform. Choose Flare for fast everyday creation or Sunburst for detailed generation and editing; both support 1K, 2K, and 4K outputs. Try them in the Playground before integrating. Media generation uses an async task API; each model's input parameters are documented separately. Results are delivered through HiAPI's CDN, with optional paid persistent storage when you need to keep an output long-term. Remote MCP and Agent Skills also connect HiAPI to coding agents. New users receive **200 Credits** on signup; check Billing for current top-up bonuses. [Sign up here](https://www.hiapi.ai/en/register?aff=DzuH&utm_source=github&utm_medium=sponsor&utm_campaign=awesome-gpt-image-2). |
 | <a href="https://www.packyapi.ai/register?aff=CV0c"><img src="data/images/sponsors/packycode.png" alt="PackyCode" width="240"></a> | Thanks to PackyCode for sponsoring this project! PackyCode is a stable, high-performance API relay provider for Claude Code, Codex, Gemini, and more. Automatic failover, smart routing, and unlimited concurrency help turn AI coding into a reliable productivity tool. [Register here](https://www.packyapi.ai/register?aff=CV0c) to get started. |
 | <a href="https://pptoken.cc/"><img src="data/images/sponsors/pptoken.png" alt="PPToken" width="240"></a> | Project sponsor. PPToken provides API relay and key distribution for ChatGPT, Claude, Gemini, and other mainstream AI models, with low-latency access, high availability, pay-as-you-go billing, and flexible subscription plans. |
+| <a href="https://onliqiu.com/r/agi2"><img src="data/images/sponsors/liqiu-api.png" alt="Liqiu API" width="240"></a> | Thanks to Liqiu API for sponsoring this project! Liqiu API is a stable, transparent, dedicated AI API relay offering access to ChatGPT, Claude, Grok, Gemini, and more. It uses pay-as-you-go billing, with multipliers starting at 0.1x, and emphasizes reliable service with around-the-clock maintenance for developers. [Register here](https://onliqiu.com/r/agi2) to get started. |
+| <a href="https://sidrune.ai/register?source=github&campaign=gptimage&promo=gptimage2"><img src="data/images/sponsors/sidrune.png" alt="Sidrune AI" width="240"></a> | **One gateway to access and manage the world's leading AI models**<br><br>Sidrune AI serves individual developers, engineering teams, and enterprises with a unified API for accessing and managing the world's leading AI models. Multi-route dynamic scheduling improves availability, while model performance, response time, and cost remain transparent and verifiable. Depending on the model and route, API call costs can be **40%–98% lower** than official or baseline prices.<br><br>[Visit and register now](https://sidrune.ai/register?source=github&campaign=gptimage&promo=gptimage2) to receive $3 in API credits. |
 
 <a name="section-vision"></a>
 
@@ -83,7 +87,7 @@ The core goal is simple: compress prose-style prompts into structured protocols.
 
 - [Full case gallery](docs/gallery.md)
 - [Gallery Part 1: cases 1-165](docs/gallery-part-1.md)
-- [Gallery Part 2: cases 166-544](docs/gallery-part-2.md)
+- [Gallery Part 2: cases 166-550](docs/gallery-part-2.md)
 - [Industrial prompt templates and pitfalls guide](docs/templates.md)
 - [Agent skill: GPT-Image2 Style Library](agents/skills/gpt-image-2-style-library/SKILL.md)
 - [MIT License](LICENSE)
@@ -98,19 +102,19 @@ Start with the case album to find a visual direction, then open the prompt templ
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>🧩 UI & Interfaces</strong><br><sub>73 cases</sub></p>
+      <p><strong>🧩 UI & Interfaces</strong><br><sub>68 cases</sub></p>
       <a href="docs/gallery.md#cat-ui"><img src="data/images/category-covers/ui.jpg" alt="UI and interfaces" width="220"></a><br>
       <sub>Apps, websites, dashboards, social screenshots, and product interfaces.</sub><br>
       <a href="docs/gallery.md#cat-ui"><strong>View Cases</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>📊 Charts & Infographics</strong><br><sub>53 cases</sub></p>
+      <p><strong>📊 Charts & Infographics</strong><br><sub>58 cases</sub></p>
       <a href="docs/gallery.md#cat-infographic"><img src="data/images/category-covers/infographic.jpg" alt="Charts and infographics" width="220"></a><br>
       <sub>Infographics, knowledge maps, technical explainers, and structured diagrams.</sub><br>
       <a href="docs/gallery.md#cat-infographic"><strong>View Cases</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>📰 Posters & Typography</strong><br><sub>90 cases</sub></p>
+      <p><strong>📰 Posters & Typography</strong><br><sub>91 cases</sub></p>
       <a href="docs/gallery.md#cat-poster"><img src="data/images/category-covers/poster.jpg" alt="Posters and typography" width="220"></a><br>
       <sub>Event posters, covers, type-driven visuals, and strong layout compositions.</sub><br>
       <a href="docs/gallery.md#cat-poster"><strong>View Cases</strong></a>
@@ -118,19 +122,19 @@ Start with the case album to find a visual direction, then open the prompt templ
   </tr>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>🛍️ Products & E-commerce</strong><br><sub>42 cases</sub></p>
+      <p><strong>🛍️ Products & E-commerce</strong><br><sub>43 cases</sub></p>
       <a href="docs/gallery.md#cat-product"><img src="data/images/category-covers/product.jpg" alt="Products and e-commerce" width="220"></a><br>
       <sub>Product shots, detail pages, packaging, selling points, and ads.</sub><br>
       <a href="docs/gallery.md#cat-product"><strong>View Cases</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>🏷️ Brand & Logos</strong><br><sub>27 cases</sub></p>
+      <p><strong>🏷️ Brand & Logos</strong><br><sub>26 cases</sub></p>
       <a href="docs/gallery.md#cat-brand"><img src="data/images/category-covers/brand.jpg" alt="Brand and logos" width="220"></a><br>
       <sub>Logos, identity systems, brand touchpoints, and campaign visuals.</sub><br>
       <a href="docs/gallery.md#cat-brand"><strong>View Cases</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>🏛️ Architecture & Spaces</strong><br><sub>12 cases</sub></p>
+      <p><strong>🏛️ Architecture & Spaces</strong><br><sub>13 cases</sub></p>
       <a href="docs/gallery.md#cat-architecture"><img src="data/images/category-covers/architecture.jpg" alt="Architecture and spaces" width="220"></a><br>
       <sub>Architecture renders, interiors, city maps, and spatial concepts.</sub><br>
       <a href="docs/gallery.md#cat-architecture"><strong>View Cases</strong></a>
@@ -144,13 +148,13 @@ Start with the case album to find a visual direction, then open the prompt templ
       <a href="docs/gallery.md#cat-photo"><strong>View Cases</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>🎨 Illustration & Art</strong><br><sub>59 cases</sub></p>
+      <p><strong>🎨 Illustration & Art</strong><br><sub>65 cases</sub></p>
       <a href="docs/gallery.md#cat-illustration"><img src="data/images/category-covers/illustration.jpg" alt="Illustration and art" width="220"></a><br>
       <sub>Illustration, art styles, material experiments, and decorative images.</sub><br>
       <a href="docs/gallery.md#cat-illustration"><strong>View Cases</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>🧍 Characters & People</strong><br><sub>31 cases</sub></p>
+      <p><strong>🧍 Characters & People</strong><br><sub>33 cases</sub></p>
       <a href="docs/gallery.md#cat-character"><img src="data/images/category-covers/character.jpg" alt="Characters and people" width="220"></a><br>
       <sub>Character design, pose references, cards, and 3D toys.</sub><br>
       <a href="docs/gallery.md#cat-character"><strong>View Cases</strong></a>
@@ -158,7 +162,7 @@ Start with the case album to find a visual direction, then open the prompt templ
   </tr>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>🎬 Scenes & Storytelling</strong><br><sub>21 cases</sub></p>
+      <p><strong>🎬 Scenes & Storytelling</strong><br><sub>22 cases</sub></p>
       <a href="docs/gallery.md#cat-scene"><img src="data/images/category-covers/scene.jpg" alt="Scenes and storytelling" width="220"></a><br>
       <sub>Storyboards, narrative scenes, livestream frames, and worldbuilding.</sub><br>
       <a href="docs/gallery.md#cat-scene"><strong>View Cases</strong></a>
@@ -170,7 +174,7 @@ Start with the case album to find a visual direction, then open the prompt templ
       <a href="docs/gallery.md#cat-history"><strong>View Cases</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>📚 Documents & Publishing</strong><br><sub>11 cases</sub></p>
+      <p><strong>📚 Documents & Publishing</strong><br><sub>12 cases</sub></p>
       <a href="docs/gallery.md#cat-document"><img src="data/images/category-covers/document.jpg" alt="Documents and publishing" width="220"></a><br>
       <sub>White papers, manuals, encyclopedic plates, and publishing layouts.</sub><br>
       <a href="docs/gallery.md#cat-document"><strong>View Cases</strong></a>
@@ -178,7 +182,7 @@ Start with the case album to find a visual direction, then open the prompt templ
   </tr>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>🧪 Other Use Cases</strong><br><sub>28 cases</sub></p>
+      <p><strong>🧪 Other Use Cases</strong><br><sub>24 cases</sub></p>
       <a href="docs/gallery.md#cat-other"><img src="data/images/category-covers/other.jpg" alt="Other use cases" width="220"></a><br>
       <sub>Creative experiments, special tasks, mixed workflows, and practical cases.</sub><br>
       <a href="docs/gallery.md#cat-other"><strong>View Cases</strong></a>
@@ -186,14 +190,14 @@ Start with the case album to find a visual direction, then open the prompt templ
     <td width="33%" valign="top" align="center">
       <h4>🖼️ Full Gallery</h4>
       <a href="docs/gallery.md"><img src="data/images/category-covers/gallery.jpg" alt="Full gallery" width="220"></a><br>
-      <sub>Browse all 544 cases by gallery part and category.</sub><br>
+      <sub>Browse all 546 cases by gallery part and category.</sub><br>
       <a href="docs/gallery.md"><strong>Open Gallery</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
       <h4>⭐ Latest Additions</h4>
-      <a href="docs/gallery-part-2.md#case-544"><img src="data/images/case544.jpg" alt="Latest additions" width="220"></a><br>
+      <a href="docs/gallery-part-2.md#case-550"><img src="data/images/case550.jpg" alt="Latest additions" width="220"></a><br>
       <sub>The newest community cases and workflows collected in the repo.</sub><br>
-      <a href="docs/gallery-part-2.md#case-544"><strong>View Latest</strong></a>
+      <a href="docs/gallery-part-2.md#case-550"><strong>View Latest</strong></a>
     </td>
   </tr>
 </table>
@@ -344,15 +348,30 @@ GOOGLE_ANALYTICS_CLIENT_SECRET=
 GOOGLE_ANALYTICS_REFRESH_TOKEN=
 ```
 
+Optional, to offer the Watcha sign-in option beside Google:
+
+```bash
+WATCHA_CLIENT_ID=
+WATCHA_CLIENT_SECRET=
+WATCHA_PUBLIC_CLIENT=false
+```
+
+`WATCHA_REDIRECT_URI` and `WATCHA_SCOPE` are optional overrides that default to `{APP_URL}/api/auth/watcha/callback` and `read email`. Until a client ID plus either a client secret or `WATCHA_PUBLIC_CLIENT=true` are set, the sign-in screen reports that Watcha is not configured.
+
 Setup checklist:
 
 - Apply [`supabase/migrations/202605090001_user_credits.sql`](supabase/migrations/202605090001_user_credits.sql) to the Supabase project.
+- Apply [`supabase/migrations/202605090002_auth_policy_lints.sql`](supabase/migrations/202605090002_auth_policy_lints.sql) to add the shared `set_updated_at` trigger helper and the select-own RLS policies for profiles, credit transactions, and generation reservations.
+- Apply [`supabase/migrations/20260509061039_fix_generation_usage_ambiguous_columns.sql`](supabase/migrations/20260509061039_fix_generation_usage_ambiguous_columns.sql) to replace `reserve_generation_usage` with the version that qualifies its column references.
 - Apply [`supabase/migrations/20260509090000_membership_billing.sql`](supabase/migrations/20260509090000_membership_billing.sql) to add membership plans, credit packs, Stripe order records, and credit adjustment RPCs.
-- Apply [`supabase/migrations/20260721090000_alipay_webpay.sql`](supabase/migrations/20260721090000_alipay_webpay.sql) before enabling Alipay website payments, then configure each credit pack's reviewed CNY price. See [Alipay website payment setup](docs/alipay-web-payment.md).
-- Apply [`supabase/migrations/20260722090000_paid_community.sql`](supabase/migrations/20260722090000_paid_community.sql) before enabling the paid community. Keep `COMMUNITY_PAYMENT_ENABLED=false` until the protected QR, Alipay onboarding, and production payment/refund checks are complete. See the [paid community runbook](docs/paid-community.md).
+- Apply [`supabase/migrations/20260509091500_membership_plan_index.sql`](supabase/migrations/20260509091500_membership_plan_index.sql) to index `user_memberships.plan_id`.
 - Apply [`supabase/migrations/20260512090000_google_account_center.sql`](supabase/migrations/20260512090000_google_account_center.sql) to add account usage summaries and forced credit charging for super admins.
 - Apply [`supabase/migrations/20260512143000_pricing_admin_metrics.sql`](supabase/migrations/20260512143000_pricing_admin_metrics.sql) to update the `$5 / 300 credits` catalog and add admin dashboard metrics.
+- Apply [`supabase/migrations/20260513095141_admin_metrics_charts.sql`](supabase/migrations/20260513095141_admin_metrics_charts.sql) to index the `profiles.created_at` and `user_memberships.created_at` timestamps the admin metrics charts group by.
 - Apply [`supabase/migrations/20260515090000_case_favorites.sql`](supabase/migrations/20260515090000_case_favorites.sql) to add per-user case favorites.
+- Apply [`supabase/migrations/20260528090000_watcha_oauth_accounts.sql`](supabase/migrations/20260528090000_watcha_oauth_accounts.sql) before offering the Watcha sign-in option, to create the `watcha_accounts` table the OAuth callback reads and writes.
+- Apply [`supabase/migrations/20260721090000_alipay_webpay.sql`](supabase/migrations/20260721090000_alipay_webpay.sql) before enabling Alipay website payments, then configure each credit pack's reviewed CNY price. See [Alipay website payment setup](docs/alipay-web-payment.md).
+- Apply [`supabase/migrations/20260722090000_paid_community.sql`](supabase/migrations/20260722090000_paid_community.sql) before enabling the paid community. Keep `COMMUNITY_PAYMENT_ENABLED=false` until the protected QR, Alipay onboarding, and production payment/refund checks are complete. See the [paid community runbook](docs/paid-community.md).
 - Apply [`supabase/migrations/20260828090000_apimart_generation_tasks.sql`](supabase/migrations/20260828090000_apimart_generation_tasks.sql) to add APIMart task IDs, actual USD costs, expiring result URLs, and provider indexes.
 - Add `https://gpt-image2.canghe.ai` and local dev URLs such as `http://127.0.0.1:5173` to Supabase Auth redirect URLs.
 - Enable the Google Provider after adding Google OAuth credentials in the Supabase Dashboard.
@@ -463,42 +482,36 @@ Only the latest collection and import run is shown here. Older imports stay in t
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>Case 539: Raw Sketchy Portrait Poster</strong></p>
-      <a href="docs/gallery-part-2.md#case-539"><img src="data/images/case539.jpg" alt="Raw Sketchy Portrait Poster" width="150"></a><br>
-      <sub>A customizable rough-ink portrait poster prompt combining an oversized subject, close companion, minimal scenery, restrained palette, and intentionally imperfect print texture.</sub><br>
-      <a href="docs/gallery-part-2.md#case-539"><strong>View Case</strong></a>
+      <p><strong>Case 545: Impasto Architectural Landmark Poster</strong></p>
+      <a href="docs/gallery-part-2.md#case-545"><img src="data/images/case545.jpg" alt="Impasto Architectural Landmark Poster" width="150"></a><br>
+      <sub>A fine-art architectural poster prompt that turns a landmark into raised impasto oil paint with palette-knife texture, refined serif lettering, and museum-print spacing.</sub><br>
+      <a href="docs/gallery-part-2.md#case-545"><strong>View Case</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>Case 540: Dreamlike Futuristic World Poster</strong></p>
-      <a href="docs/gallery-part-2.md#case-540"><img src="data/images/case540.jpg" alt="Dreamlike Futuristic World Poster" width="150"></a><br>
-      <sub>A vertical editorial art-poster prompt for surreal future cities with sculptural architecture, oversized plants, tiny people, vintage travel texture, and luxury pacing.</sub><br>
-      <a href="docs/gallery-part-2.md#case-540"><strong>View Case</strong></a>
+      <p><strong>Case 546: Coffee Shop Travel Journal Split Page</strong></p>
+      <a href="docs/gallery-part-2.md#case-546"><img src="data/images/case546.jpg" alt="Coffee Shop Travel Journal Split Page" width="150"></a><br>
+      <sub>A split travel-journal page pairing a documentary cafe photo with a matching ink-and-watercolor sketch, paper texture, captions, and analog grain.</sub><br>
+      <a href="docs/gallery-part-2.md#case-546"><strong>View Case</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>Case 541: 50/50 Mixed-Media Memory Card</strong></p>
-      <a href="docs/gallery-part-2.md#case-541"><img src="data/images/case541.jpg" alt="50/50 Mixed-Media Memory Card" width="150"></a><br>
-      <sub>A reference-photo editing prompt that keeps the top photo intact and converts the lower half into a handmade paper memory card with wax-crayon sketching.</sub><br>
-      <a href="docs/gallery-part-2.md#case-541"><strong>View Case</strong></a>
+      <p><strong>Case 547: Japanese Chibi Character Interaction</strong></p>
+      <a href="docs/gallery-part-2.md#case-547"><img src="data/images/case547.jpg" alt="Japanese Chibi Character Interaction" width="150"></a><br>
+      <sub>A reusable two-character chibi prompt for sweet interactions, colored-pencil texture, simple faces, clean whitespace, and small decorative accents.</sub><br>
+      <a href="docs/gallery-part-2.md#case-547"><strong>View Case</strong></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>Case 542: Black-and-White Typographic Portrait Poster</strong></p>
-      <a href="docs/gallery-part-2.md#case-542"><img src="data/images/case542.jpg" alt="Black-and-White Typographic Portrait Poster" width="150"></a><br>
-      <sub>A high-contrast monochrome typographic portrait prompt that fuses side-profile silhouettes, rough ink texture, microtext, and a large readable text block.</sub><br>
-      <a href="docs/gallery-part-2.md#case-542"><strong>View Case</strong></a>
+      <p><strong>Case 549: Doodle Country Travel Map Illustration</strong></p>
+      <a href="docs/gallery-part-2.md#case-549"><img src="data/images/case549.jpg" alt="Doodle Country Travel Map Illustration" width="150"></a><br>
+      <sub>A pen-and-ink travel map prompt that fills a country outline with landmarks, food, nature, culture, wildlife, and hand-lettered title work.</sub><br>
+      <a href="docs/gallery-part-2.md#case-549"><strong>View Case</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>Case 543: Travel Souvenir Enamel Pin Badge</strong></p>
-      <a href="docs/gallery-part-2.md#case-543"><img src="data/images/case543.jpg" alt="Travel Souvenir Enamel Pin Badge" width="150"></a><br>
-      <sub>A product-design prompt that turns a travel photo into a glossy enamel pin badge with gold dividers, scene hierarchy, simplified figure rules, and fabric backdrop.</sub><br>
-      <a href="docs/gallery-part-2.md#case-543"><strong>View Case</strong></a>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <p><strong>Case 544: Preschool Vocabulary Learning Card</strong></p>
-      <a href="docs/gallery-part-2.md#case-544"><img src="data/images/case544.jpg" alt="Preschool Vocabulary Learning Card" width="150"></a><br>
-      <sub>A preschool learning-card prompt for clean object-and-part vocabulary layouts with realistic produce, dotted arrows, simple illustration, and clear labels.</sub><br>
-      <a href="docs/gallery-part-2.md#case-544"><strong>View Case</strong></a>
+      <p><strong>Case 550: Anime Action Short Development Board</strong></p>
+      <a href="docs/gallery-part-2.md#case-550"><img src="data/images/case550.jpg" alt="Anime Action Short Development Board" width="150"></a><br>
+      <sub>A vertical anime pre-production board combining character sheets with a 12-frame action storyboard, camera notes, timing, and motion arrows.</sub><br>
+      <a href="docs/gallery-part-2.md#case-550"><strong>View Case</strong></a>
     </td>
   </tr>
 </table>

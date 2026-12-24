@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/github/stars/freestylefly/awesome-gpt-image-2?style=flat-square&color=rgb(25%2C%20121%2C%20255)" alt="Stars"></a>
   <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/github/forks/freestylefly/awesome-gpt-image-2?style=flat-square&color=green" alt="Forks"></a>
-  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/badge/Cases-544-blueviolet?style=flat-square" alt="Cases"></a>
+  <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/badge/Cases-546-blueviolet?style=flat-square" alt="Cases"></a>
   <a href="https://github.com/freestylefly/awesome-gpt-image-2"><img src="https://img.shields.io/badge/100%25-Original_AI_Rewritten-green?style=flat-square" alt="Original"></a>
 </p>
 
@@ -62,9 +62,13 @@ WeChat 公式アカウント **苍何(Canghe)** をフォローするか、下�
 | スポンサー | 説明 |
 | ---------- | ---- |
 | <a href="https://apimart.ai/register?aff=oQgzUQ"><img src="data/images/sponsors/apimart.jpg" alt="APIMart" width="240"></a> | APIMart による本プロジェクトへのサポートに感謝します。APIMart は AI 画像/動画生成に特化した低価格 API プラットフォームで、GPT-Image-2 を `$0.006/image` から利用でき、1 ドルで 160 枚以上の画像を生成できます。画像と動画をひとつの非同期 API で扱い、タスク送信後に ID を受け取り、ポーリングまたはコールバックで結果を取得できます。数万枚規模のバッチ生成でもタイムアウトを抑え、モデル変更時もコードを書き換えずに対応できます。従量課金で月額料金はありません。[こちらから登録](https://apimart.ai/register?aff=oQgzUQ)して利用を始められます。 |
-| <a href="https://www.hiapi.ai/zh/register?aff=DzuH"><img src="data/images/sponsors/hiapi.jpg" alt="hiapi" width="240"></a> | hiapi による本プロジェクトへのサポートに感謝します。hiapi は AI 画像/動画生成 API プラットフォームで、GPT-Image-2（テキストから画像、画像編集、1K–4K）に加えて Seedance、Kling、Wan などの動画モデルも、ひとつの統一非同期 API で扱えます。タスクを送信して `task_id` を受け取り、ポーリングまたはコールバックで結果を取得でき、バッチ処理でもタイムアウトしにくく、モデル変更時もコードを書き換えずに対応できます。生成結果は hiapi 独自 CDN に保存され、**永続ストレージ**に対応しているため、画像/動画 URL を長期的に利用でき、急いで自分でダウンロードしてバックアップする必要がありません。Remote MCP と Agent Skills をネイティブに備え、Claude Code と Cursor にそのまま接続できます。中国語 UI とドキュメント、WeChat Pay、従量課金、月額料金なし。新規ユーザーには $1 の無料クレジット（約 50 枚分）が付与されます。[こちらから登録](https://www.hiapi.ai/zh/register?aff=DzuH&utm_source=github&utm_medium=sponsor&utm_campaign=awesome-gpt-image-2)して利用を始められます。 |
+| <a href="https://www.dreamto.ai/?utm_source=awesome-gpt-image-2"><img src="data/images/sponsors/dreamto.jpg" alt="DreamTo" width="240"></a> | 本プロジェクトをご支援いただいている **[DreamTo](https://www.dreamto.ai/?utm_source=awesome-gpt-image-2)** に感謝いたします！DreamTo は、**最高のコストパフォーマンスを誇る AI API プラットフォーム**を目指し、世界で注目を集める最新の AI モデルをリリース初日（Day 0）から提供。公式料金と比較して最大 **90%** のコスト削減が可能です。<br>🔥 **GPT Image は1枚わずか $0.004〜、$1 で250枚の画像を生成可能！** Nano Banana シリーズは1枚 $0.01〜。Kling、Seedance、Wan、MAGI などの人気動画生成モデルも大幅割引でご利用いただけます。<br>🎁 **新規登録で Nano Banana の画像生成10枚分、MiniMax H3 の動画生成2本分を無料プレゼント！さらに、MiniMax H3 Image は無料で使い放題！**<br>👉 **[今すぐ DreamTo に登録して無料特典を受け取る →](https://www.dreamto.ai/?utm_source=awesome-gpt-image-2)** |
+| <a href="https://apixo.ai/ja?utm_source=github&utm_medium=sponsorship&utm_campaign=awesome_gpt_image&utm_content=brand_mention" target="_blank" rel="noopener noreferrer"><img src="data/images/sponsors/apixo-ai-stacked-on-black.png" width="90" alt="APIXO AI: オールインワン AI 動画生成・マルチモーダル創作プラットフォーム"></a> | **[APIXO AI](https://apixo.ai/ja?utm_source=github&utm_medium=sponsorship&utm_campaign=awesome_gpt_image&utm_content=brand_mention): オールインワン AI 動画生成・マルチモーダル創作プラットフォーム**<br><br>高品質な4K動画・画像をWebで素早く生成。エンタープライズAPI経由の自動化にも対応。<br>🔥 **[Seedream 5.5](https://apixo.ai/ja/models/seedream-5-5?utm_source=github&utm_medium=sponsorship&utm_campaign=awesome_gpt_image&utm_content=seedream_5_5) 画像生成API 公式価格の30%OFF、1枚わずか $0.014 から！**<br>👉 **[APIXO ブラックフライデー特別セールを見る →](https://apixo.ai/ja/deals/black-friday?utm_source=github&utm_medium=sponsorship&utm_campaign=awesome_gpt_image&utm_content=black_friday)** |
+| <a href="https://www.hiapi.ai/en/register?aff=DzuH&utm_source=github&utm_medium=sponsor&utm_campaign=awesome-gpt-image-2"><img src="data/images/sponsors/hiapi.jpg" alt="hiapi" width="240"></a> | HiAPI による本プロジェクトへのサポートに感謝します。HiAPI は GPT Image 2.5 Flare と Sunburst をはじめ、画像・動画・音声モデルを一つの API プラットフォームで提供しています。Flare は日常的な制作をすばやく進めたいときに、Sunburst は細部まで重視する生成・編集に適しています。どちらも 1K、2K、4K の出力に対応し、連携前に Playground で試せます。メディア生成には非同期タスク API を使用し、入力パラメータはモデルごとのドキュメントで確認できます。生成結果は HiAPI の CDN から提供され、長期保存が必要な場合は有料の永続ストレージを選択できます。Remote MCP と Agent Skills を使った AI コーディングツールとの連携にも対応しています。新規登録で **200 Credits** を受け取れます。チャージ特典の最新条件は Billing ページをご確認ください。[こちらから登録](https://www.hiapi.ai/en/register?aff=DzuH&utm_source=github&utm_medium=sponsor&utm_campaign=awesome-gpt-image-2)できます。 |
 | <a href="https://www.packyapi.ai/register?aff=CV0c"><img src="data/images/sponsors/packycode.png" alt="PackyCode" width="240"></a> | PackyCode による本プロジェクトへのサポートに感謝します。PackyCode は Claude Code、Codex、Gemini などに対応する、安定性と処理性能に優れた API リレープロバイダーです。自動フェイルオーバー、スマートルーティング、無制限の同時実行により、AI コーディングの生産性を高めます。[こちらから登録](https://www.packyapi.ai/register?aff=CV0c)して利用を始められます。 |
 | <a href="https://pptoken.cc/"><img src="data/images/sponsors/pptoken.png" alt="PPToken" width="240"></a> | プロジェクトスポンサー。PPToken は ChatGPT、Claude、Gemini など主要 AI モデル向けの API リレーとキー配布を提供し、低遅延、高可用性、従量課金、柔軟なサブスクリプションに対応しています。 |
+| <a href="https://onliqiu.com/r/agi2"><img src="data/images/sponsors/liqiu-api.png" alt="立秋 API" width="240"></a> | 立秋 API による本プロジェクトへのサポートに感謝します。立秋 API は、ChatGPT、Claude、Grok、Gemini などに対応する、安定性と透明性を重視した AI API リレープロバイダーです。従量課金で、料金倍率は 0.1x から。開発者向けに、深夜もメンテナンスを続ける信頼性の高いサービスを掲げています。[こちらから登録](https://onliqiu.com/r/agi2)して利用を始められます。 |
+| <a href="https://sidrune.ai/register?source=github&campaign=gptimage&promo=gptimage2"><img src="data/images/sponsors/sidrune.png" alt="Sidrune AI" width="240"></a> | **世界の主要 AI モデルへの接続と管理を、一つの窓口で**<br><br>Sidrune AI は個人開発者、技術チーム、企業に向けて、世界の主要 AI モデルへ接続・管理するための統一 API を提供します。マルチルートの動的スケジューリングで可用性を高め、モデルの性能、応答時間、費用は透明に確認できます。モデルとルートによって、API 呼び出しコストは公式価格や基準価格より 40%—98% 低く抑えられます。<br><br>[今すぐアクセスして登録](https://sidrune.ai/register?source=github&campaign=gptimage&promo=gptimage2)すると、$3 分の API クレジットを受け取れます。 |
 
 <a name="section-vision"></a>
 
@@ -82,7 +86,7 @@ GPT-Image2 が広く利用できるようになったことで、AI 画像生成
 
 - [ケースギャラリー全体](docs/gallery.md)
 - [Gallery Part 1：ケース 1-165](docs/gallery-part-1.md)
-- [Gallery Part 2：ケース 166-544](docs/gallery-part-2.md)
+- [Gallery Part 2：ケース 166-550](docs/gallery-part-2.md)
 - [産業向けプロンプトテンプレートと落とし穴ガイド](docs/templates.md#section-templates)
 - [Agent Skill：GPT-Image2 Style Library](agents/skills/gpt-image-2-style-library/SKILL.md)
 - [MIT License](LICENSE)
@@ -97,19 +101,19 @@ GPT-Image2 が広く利用できるようになったことで、AI 画像生成
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>🧩 UI とインターフェース</strong><br><sub>73 cases</sub></p>
+      <p><strong>🧩 UI とインターフェース</strong><br><sub>68 cases</sub></p>
       <a href="docs/gallery.md#cat-ui"><img src="data/images/category-covers/ui.jpg" alt="UI とインターフェース" width="220"></a><br>
       <sub>アプリ、Web サイト、ダッシュボード、SNS スクリーンショット、プロダクト UI。</sub><br>
       <a href="docs/gallery.md#cat-ui"><strong>ケースを見る</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>📊 チャートとインフォグラフィック</strong><br><sub>53 cases</sub></p>
+      <p><strong>📊 チャートとインフォグラフィック</strong><br><sub>58 cases</sub></p>
       <a href="docs/gallery.md#cat-infographic"><img src="data/images/category-covers/infographic.jpg" alt="チャートとインフォグラフィック" width="220"></a><br>
       <sub>インフォグラフィック、ナレッジマップ、技術解説、構造化図解。</sub><br>
       <a href="docs/gallery.md#cat-infographic"><strong>ケースを見る</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>📰 ポスターとタイポグラフィ</strong><br><sub>90 cases</sub></p>
+      <p><strong>📰 ポスターとタイポグラフィ</strong><br><sub>91 cases</sub></p>
       <a href="docs/gallery.md#cat-poster"><img src="data/images/category-covers/poster.jpg" alt="ポスターとタイポグラフィ" width="220"></a><br>
       <sub>イベントポスター、カバー、文字主体のビジュアル、強いレイアウト構成。</sub><br>
       <a href="docs/gallery.md#cat-poster"><strong>ケースを見る</strong></a>
@@ -117,19 +121,19 @@ GPT-Image2 が広く利用できるようになったことで、AI 画像生成
   </tr>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>🛍️ 商品と E コマース</strong><br><sub>42 cases</sub></p>
+      <p><strong>🛍️ 商品と E コマース</strong><br><sub>43 cases</sub></p>
       <a href="docs/gallery.md#cat-product"><img src="data/images/category-covers/product.jpg" alt="商品と E コマース" width="220"></a><br>
       <sub>商品カット、詳細ページ、パッケージ、訴求ポイント、広告表現。</sub><br>
       <a href="docs/gallery.md#cat-product"><strong>ケースを見る</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>🏷️ ブランドとロゴ</strong><br><sub>27 cases</sub></p>
+      <p><strong>🏷️ ブランドとロゴ</strong><br><sub>26 cases</sub></p>
       <a href="docs/gallery.md#cat-brand"><img src="data/images/category-covers/brand.jpg" alt="ブランドとロゴ" width="220"></a><br>
       <sub>ロゴ、アイデンティティシステム、ブランド接点、キャンペーンビジュアル。</sub><br>
       <a href="docs/gallery.md#cat-brand"><strong>ケースを見る</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>🏛️ 建築と空間</strong><br><sub>12 cases</sub></p>
+      <p><strong>🏛️ 建築と空間</strong><br><sub>13 cases</sub></p>
       <a href="docs/gallery.md#cat-architecture"><img src="data/images/category-covers/architecture.jpg" alt="建築と空間" width="220"></a><br>
       <sub>建築レンダリング、インテリア、都市地図、空間コンセプト。</sub><br>
       <a href="docs/gallery.md#cat-architecture"><strong>ケースを見る</strong></a>
@@ -143,13 +147,13 @@ GPT-Image2 が広く利用できるようになったことで、AI 画像生成
       <a href="docs/gallery.md#cat-photo"><strong>ケースを見る</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>🎨 イラストとアート</strong><br><sub>59 cases</sub></p>
+      <p><strong>🎨 イラストとアート</strong><br><sub>65 cases</sub></p>
       <a href="docs/gallery.md#cat-illustration"><img src="data/images/category-covers/illustration.jpg" alt="イラストとアート" width="220"></a><br>
       <sub>イラスト、アートスタイル、素材実験、装飾的な画面表現。</sub><br>
       <a href="docs/gallery.md#cat-illustration"><strong>ケースを見る</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>🧍 キャラクターと人物</strong><br><sub>31 cases</sub></p>
+      <p><strong>🧍 キャラクターと人物</strong><br><sub>33 cases</sub></p>
       <a href="docs/gallery.md#cat-character"><img src="data/images/category-covers/character.jpg" alt="キャラクターと人物" width="220"></a><br>
       <sub>キャラクターデザイン、ポーズ資料、カード、3D トイ表現。</sub><br>
       <a href="docs/gallery.md#cat-character"><strong>ケースを見る</strong></a>
@@ -157,7 +161,7 @@ GPT-Image2 が広く利用できるようになったことで、AI 画像生成
   </tr>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>🎬 シーンとストーリーテリング</strong><br><sub>21 cases</sub></p>
+      <p><strong>🎬 シーンとストーリーテリング</strong><br><sub>22 cases</sub></p>
       <a href="docs/gallery.md#cat-scene"><img src="data/images/category-covers/scene.jpg" alt="シーンとストーリーテリング" width="220"></a><br>
       <sub>絵コンテ、物語性のあるシーン、ライブ配信フレーム、世界観構築。</sub><br>
       <a href="docs/gallery.md#cat-scene"><strong>ケースを見る</strong></a>
@@ -169,7 +173,7 @@ GPT-Image2 が広く利用できるようになったことで、AI 画像生成
       <a href="docs/gallery.md#cat-history"><strong>ケースを見る</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>📚 ドキュメントと出版物</strong><br><sub>11 cases</sub></p>
+      <p><strong>📚 ドキュメントと出版物</strong><br><sub>12 cases</sub></p>
       <a href="docs/gallery.md#cat-document"><img src="data/images/category-covers/document.jpg" alt="ドキュメントと出版物" width="220"></a><br>
       <sub>ホワイトペーパー、マニュアル、百科図版、出版レイアウト。</sub><br>
       <a href="docs/gallery.md#cat-document"><strong>ケースを見る</strong></a>
@@ -177,7 +181,7 @@ GPT-Image2 が広く利用できるようになったことで、AI 画像生成
   </tr>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>🧪 その他のユースケース</strong><br><sub>28 cases</sub></p>
+      <p><strong>🧪 その他のユースケース</strong><br><sub>24 cases</sub></p>
       <a href="docs/gallery.md#cat-other"><img src="data/images/category-covers/other.jpg" alt="その他のユースケース" width="220"></a><br>
       <sub>クリエイティブ実験、特殊タスク、複合ワークフロー、実務ケース。</sub><br>
       <a href="docs/gallery.md#cat-other"><strong>ケースを見る</strong></a>
@@ -185,14 +189,14 @@ GPT-Image2 が広く利用できるようになったことで、AI 画像生成
     <td width="33%" valign="top" align="center">
       <h4>🖼️ フルギャラリー</h4>
       <a href="docs/gallery.md"><img src="data/images/category-covers/gallery.jpg" alt="フルギャラリー" width="220"></a><br>
-      <sub>全 544 件のケースをパートとカテゴリ別に閲覧できます。</sub><br>
+      <sub>全 546 件のケースをパートとカテゴリ別に閲覧できます。</sub><br>
       <a href="docs/gallery.md"><strong>ギャラリーを開く</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
       <h4>⭐ 最新の事例</h4>
-      <a href="docs/gallery-part-2.md#case-544"><img src="data/images/case544.jpg" alt="最新の事例" width="220"></a><br>
+      <a href="docs/gallery-part-2.md#case-550"><img src="data/images/case550.jpg" alt="最新の事例" width="220"></a><br>
       <sub>リポジトリに新しく収録されたコミュニティ事例とワークフロー。</sub><br>
-      <a href="docs/gallery-part-2.md#case-544"><strong>最新を見る</strong></a>
+      <a href="docs/gallery-part-2.md#case-550"><strong>最新を見る</strong></a>
     </td>
   </tr>
 </table>
@@ -341,13 +345,30 @@ GOOGLE_ANALYTICS_CLIENT_SECRET=
 GOOGLE_ANALYTICS_REFRESH_TOKEN=
 ```
 
+任意：Google に加えて Watcha サインインを提供する場合：
+
+```bash
+WATCHA_CLIENT_ID=
+WATCHA_CLIENT_SECRET=
+WATCHA_PUBLIC_CLIENT=false
+```
+
+`WATCHA_REDIRECT_URI` と `WATCHA_SCOPE` は任意の上書き項目で、既定値はそれぞれ `{APP_URL}/api/auth/watcha/callback` と `read email` です。クライアント ID と、クライアントシークレットまたは `WATCHA_PUBLIC_CLIENT=true` を設定するまでは、サインイン画面に Watcha が未設定である旨が表示されます。
+
 セットアップチェックリスト：
 
 - [`supabase/migrations/202605090001_user_credits.sql`](supabase/migrations/202605090001_user_credits.sql) を Supabase プロジェクトへ適用します。
+- [`supabase/migrations/202605090002_auth_policy_lints.sql`](supabase/migrations/202605090002_auth_policy_lints.sql) を適用し、共有の `set_updated_at` トリガー関数と、profiles・credit_transactions・generation_reservations の「本人のみ読み取り可」RLS ポリシーを追加します。
+- [`supabase/migrations/20260509061039_fix_generation_usage_ambiguous_columns.sql`](supabase/migrations/20260509061039_fix_generation_usage_ambiguous_columns.sql) を適用し、`reserve_generation_usage` を列参照を修飾した版に置き換えます。
 - [`supabase/migrations/20260509090000_membership_billing.sql`](supabase/migrations/20260509090000_membership_billing.sql) を適用し、メンバーシッププラン、クレジットパック、Stripe 注文レコード、クレジット調整 RPC を追加します。
+- [`supabase/migrations/20260509091500_membership_plan_index.sql`](supabase/migrations/20260509091500_membership_plan_index.sql) を適用し、`user_memberships.plan_id` に索引を追加します。
 - [`supabase/migrations/20260512090000_google_account_center.sql`](supabase/migrations/20260512090000_google_account_center.sql) を適用し、アカウント利用サマリーとスーパー管理者向けの強制クレジット課金を追加します。
 - [`supabase/migrations/20260512143000_pricing_admin_metrics.sql`](supabase/migrations/20260512143000_pricing_admin_metrics.sql) を適用し、`$5 / 300 credits` のカタログを更新して管理ダッシュボード指標を追加します。
+- [`supabase/migrations/20260513095141_admin_metrics_charts.sql`](supabase/migrations/20260513095141_admin_metrics_charts.sql) を適用し、管理ダッシュボードのグラフが集計する `profiles.created_at` と `user_memberships.created_at` に索引を追加します。
 - [`supabase/migrations/20260515090000_case_favorites.sql`](supabase/migrations/20260515090000_case_favorites.sql) を適用し、ユーザーごとのケースお気に入り機能を追加します。
+- Watcha ログインを提供する前に [`supabase/migrations/20260528090000_watcha_oauth_accounts.sql`](supabase/migrations/20260528090000_watcha_oauth_accounts.sql) を適用し、OAuth コールバックが読み書きする `watcha_accounts` テーブルを作成します。
+- Alipay ウェブ決済を有効化する前に [`supabase/migrations/20260721090000_alipay_webpay.sql`](supabase/migrations/20260721090000_alipay_webpay.sql) を適用し、販売する各クレジットパックの確認済み人民元価格を設定します。詳しくは [Alipay ウェブ決済の設定](docs/alipay-web-payment.md) を参照してください。
+- 有料コミュニティを有効化する前に [`supabase/migrations/20260722090000_paid_community.sql`](supabase/migrations/20260722090000_paid_community.sql) を適用します。保護された QR コード、Alipay 審査、本番の決済・返金確認が完了するまで `COMMUNITY_PAYMENT_ENABLED=false` を維持してください。詳しくは[有料コミュニティ運用ガイド](docs/paid-community.md)を参照してください。
 - [`supabase/migrations/20260828090000_apimart_generation_tasks.sql`](supabase/migrations/20260828090000_apimart_generation_tasks.sql) を適用し、APIMart タスク ID、実際の USD コスト、有効期限付き結果 URL、プロバイダー索引を追加します。
 - Supabase Auth の Redirect URLs に `https://gpt-image2.canghe.ai` と、`http://127.0.0.1:5173` などのローカル開発 URL を追加します。
 - Supabase Dashboard に Google OAuth 認証情報を追加したうえで Google Provider を有効化します。
@@ -458,42 +479,36 @@ GOOGLE_ANALYTICS_REFRESH_TOKEN=
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>Case 539：ラフスケッチ人物ポスター</strong></p>
-      <a href="docs/gallery-part-2.md#case-539"><img src="data/images/case539.jpg" alt="Raw Sketchy Portrait Poster" width="150"></a><br>
-      <sub>ラフな墨線ポスターで、半身人物、近くの相棒、最小限の背景、抑えた配色、紙の印刷質感を制御する例。</sub><br>
-      <a href="docs/gallery-part-2.md#case-539"><strong>ケースを見る</strong></a>
+      <p><strong>Case 545: 厚塗り建築ランドマークアートポスター</strong></p>
+      <a href="docs/gallery-part-2.md#case-545"><img src="data/images/case545.jpg" alt="厚塗り建築ランドマークアートポスター" width="150"></a><br>
+      <sub>ランドマークを厚塗り油彩へ変換し、パレットナイフ質感、上品なセリフ文字、余白を整える建築アートポスター。</sub><br>
+      <a href="docs/gallery-part-2.md#case-545"><strong>ケースを見る</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>Case 540：夢のような未来都市エディトリアルポスター</strong></p>
-      <a href="docs/gallery-part-2.md#case-540"><img src="data/images/case540.jpg" alt="Dreamlike Futuristic World Poster" width="150"></a><br>
-      <sub>未来都市、彫刻的建築、大きな植物、小さな人物、ヴィンテージ旅行ポスター質感を組み合わせる縦型編集ポスター。</sub><br>
-      <a href="docs/gallery-part-2.md#case-540"><strong>ケースを見る</strong></a>
+      <p><strong>Case 546: カフェ旅行ジャーナル分割ページ</strong></p>
+      <a href="docs/gallery-part-2.md#case-546"><img src="data/images/case546.jpg" alt="カフェ旅行ジャーナル分割ページ" width="150"></a><br>
+      <sub>カフェ写真と同じ構図のインク水彩スケッチを左右に並べ、紙質、控えめなキャプション、フィルム粒子を整える例。</sub><br>
+      <a href="docs/gallery-part-2.md#case-546"><strong>ケースを見る</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>Case 541：50/50 ミックスメディア思い出カード</strong></p>
-      <a href="docs/gallery-part-2.md#case-541"><img src="data/images/case541.jpg" alt="50/50 Mixed-Media Memory Card" width="150"></a><br>
-      <sub>参照写真の上半分を保持し、下半分を手工紙、色面、ワックスクレヨン線画へ変換する思い出カード。</sub><br>
-      <a href="docs/gallery-part-2.md#case-541"><strong>ケースを見る</strong></a>
+      <p><strong>Case 547: 日本風ちびキャラ交流イラスト</strong></p>
+      <a href="docs/gallery-part-2.md#case-547"><img src="data/images/case547.jpg" alt="日本風ちびキャラ交流イラスト" width="150"></a><br>
+      <sub>2 人のちびキャラ交流を作る再利用型プロンプトで、色鉛筆質感、素朴な表情、余白、小さな装飾を制御する。</sub><br>
+      <a href="docs/gallery-part-2.md#case-547"><strong>ケースを見る</strong></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top" align="center">
-      <p><strong>Case 542：白黒タイポグラフィ肖像ポスター</strong></p>
-      <a href="docs/gallery-part-2.md#case-542"><img src="data/images/case542.jpg" alt="Black-and-White Typographic Portrait Poster" width="150"></a><br>
-      <sub>横顔シルエット、粗いインク、小さな編集テキスト、大きな可読文字ブロックを組み合わせる白黒ポスター。</sub><br>
-      <a href="docs/gallery-part-2.md#case-542"><strong>ケースを見る</strong></a>
+      <p><strong>Case 549: 国別トラベル落書きマップイラスト</strong></p>
+      <a href="docs/gallery-part-2.md#case-549"><img src="data/images/case549.jpg" alt="国別トラベル落書きマップイラスト" width="150"></a><br>
+      <sub>国の輪郭に名所、食、自然、文化、野生動物、手描き文字を詰め込むペン画トラベルマップ。</sub><br>
+      <a href="docs/gallery-part-2.md#case-549"><strong>ケースを見る</strong></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <p><strong>Case 543：旅の記念エナメルピンバッジ</strong></p>
-      <a href="docs/gallery-part-2.md#case-543"><img src="data/images/case543.jpg" alt="Travel Souvenir Enamel Pin Badge" width="150"></a><br>
-      <sub>旅行写真を金色の仕切り線、簡略化した人物、光沢エナメル、濃紺の布地背景で構成するピンバッジ。</sub><br>
-      <a href="docs/gallery-part-2.md#case-543"><strong>ケースを見る</strong></a>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <p><strong>Case 544：幼児向け語彙分解学習カード</strong></p>
-      <a href="docs/gallery-part-2.md#case-544"><img src="data/images/case544.jpg" alt="Preschool Vocabulary Learning Card" width="150"></a><br>
-      <sub>大きな対象、部分説明、点線矢印、簡単なイラスト、読みやすい英語ラベルを使う幼児向け語彙カード。</sub><br>
-      <a href="docs/gallery-part-2.md#case-544"><strong>ケースを見る</strong></a>
+      <p><strong>Case 550: アニメアクション短編制作ボード</strong></p>
+      <a href="docs/gallery-part-2.md#case-550"><img src="data/images/case550.jpg" alt="アニメアクション短編制作ボード" width="150"></a><br>
+      <sub>キャラクター設定表と 12 コマのアクション絵コンテを縦長の制作ボードにまとめ、カメラ注記と動線を整理する。</sub><br>
+      <a href="docs/gallery-part-2.md#case-550"><strong>ケースを見る</strong></a>
     </td>
   </tr>
 </table>
